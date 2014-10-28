@@ -1,1 +1,7 @@
-See readme at the bottom of the main page.
+# AqlaSerializer
+
+Basically this is a fork of well known [protobuf-net](https://github.com/mgravell/protobuf-net) project. 
+
+Protobuf-net tries to maintain Google Protocol Buffers format compatibility and because of this it have problems with handling .NET specific features.
+
+AqlaSerializer project goal is not such compatibility but instead focus on support for .NET specific features. The current V1 still uses Protocol Buffers format but the next V2 will use own binary format.
