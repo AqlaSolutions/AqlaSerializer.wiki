@@ -77,7 +77,7 @@ Pseudo specification for the format:
 		// value object (non-rto)
 		// the same data as rto
 		...
-All special handling (lists, dictionaries) should be done inside the corresponding serializer class and written as a field data.
+All special handling (lists, dictionaries) should be done inside the corresponding serializer class and written as a field data. It's very important that items count should go before items themselves so we can create an array if needed before populating it so it can be referenced from inside itself.
 
 The field numbering option is a global option per TypeModel. Either you need verisoning or not. There is no point to serialize some types with versioning and some without.
 
