@@ -34,7 +34,7 @@ By default all subtypes are automatically registered in base types as with Proto
 
 Also by default all member types are automatically registered too. So you can use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with dependencies included. Then you can transfer _RuntimeTypeModel.Types_ (with _Serialize<Type[]>_) to another RuntimeTypeModel where you call _InitializeWithExactTypes_ to load all the types in the same order so they have the same keys.
 
-DefaultAutoAddStrategy have some additional settings, just look through IntelliSense. For an example you can disable some of default behaviors.
+Look with IntelliSense to find additional settings like you can disable some of default behaviors.
 
 ## Platforms
 Everything the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
