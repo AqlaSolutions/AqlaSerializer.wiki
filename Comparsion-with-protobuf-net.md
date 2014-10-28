@@ -23,7 +23,7 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 ### Implicit Fields
 This option is enabled by default for SerializableType attribute.
 
-### Default behavior for types
+### Default behavior for adding types
 This thing has been refactored out of RuntimeTypeModel. You can create your own IAutoAddStrategy and inject it into model (AutoAddStrategy property). You can even support any custom attributes. Note that it's required to inherit from DefaultAutoAddStrategy so you have access to some important protected methods.
 
 Use TypeModel.DefaultAutoAddStrategy to get DefaultAutoAddStrategy that is used in TypeModel.Default.
