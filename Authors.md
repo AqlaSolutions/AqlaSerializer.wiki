@@ -1,4 +1,4 @@
-**Vladyslav Taranov**, author of this specific protobuf-net fork.
+**Vladyslav Taranov**, author of AqlaSerializer, this specific protobuf-net fork.
 
 **Marc Gravell**, the designer and writer of the original protobuf-net - .NET implementation of Google Protocol Buffers.
 
