@@ -1,4 +1,4 @@
-The current V1 is compatible with Google Protocols Buffers as much as protobuf-net. See bcl.proto for introduced types description.
+The current V1 is compatible with Google Protocols Buffers as much as protobuf-net. See tools/bcl.proto for introduced types description.
 
 Note that all root objects are wrapped inside NetObjectProxy type. This is a key difference from protobuf-net that makes its format incompatible with AqlaSerializer.
 
