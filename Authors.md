@@ -4,7 +4,7 @@
 
 ***
 
-**Here are other credits for protobuf-net:**
+**Here are credits for protobuf-net:**
 
 The .proto serialization format is a credit to Google's ingenuity.
 
