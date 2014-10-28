@@ -39,6 +39,8 @@ You can use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types w
 Look via _IntelliSense_ to find additional settings like you can disable some of default behaviors.
 
 ## Platforms
-Everything the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
+Everything is the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
 
-Vdproj installation project has been removed.
+
+## Other
+vdproj installation project has been removed.
