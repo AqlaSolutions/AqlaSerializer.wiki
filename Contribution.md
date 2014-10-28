@@ -3,6 +3,7 @@ I accept pull requests. By submitting your code (including tests) you agree that
 What's in the "to do" list?
 
 Main things are:
+
 1. [New binary format](https://github.com/AqlaSolutions/AqlaSerializer/wiki/V2-plan.-New-binary-format)
 2. [Binary Formatter unittests integration](https://github.com/AqlaSolutions/AqlaSerializer/wiki/V2-plan.-Use-Binary-Formatter-tests-from-Mono)
 
