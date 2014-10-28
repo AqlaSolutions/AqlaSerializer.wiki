@@ -1,0 +1,1 @@
+The feature should allow making binary patches for an object so it can be easily synchronized through the network only when any changes detected and without resending the full data.
