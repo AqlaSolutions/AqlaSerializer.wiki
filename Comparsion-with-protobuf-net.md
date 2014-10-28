@@ -4,7 +4,7 @@ It was absolutely broken in protobuf-net. Think AqlaSerializer is a solution.
 Note that Protocol Buffers format restrictions still does not allow it to work in some cases. It will be improved in V2. Also do not try to reference tuple class instances from inside them. However things are much better when compared to protobuf-net.
 
 ## Null support
-Now it's automatically used where possible.
+Now it's automatically used where possible. Data size overhead on this will be removed in V2 with new binary format.
 
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. Legacy attributes are supported when you reference protobuf-net.dll.
