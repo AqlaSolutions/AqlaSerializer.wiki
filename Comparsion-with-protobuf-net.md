@@ -19,14 +19,8 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 <tr><td>SurrogateConverter</td><td>ProtoConverter</td>
 </table>
 
-### Implicit Fields
-This option is enabled by default for SerializableType attribute. 
-
-Properties that can't be set will not be added with ImplicitFields.
-
-Added more ImplicitFields options.
-
-### Default behavior for adding types
+### Adding types
+#### Default behavior
 This thing has been refactored out of _RuntimeTypeModel_. You can create your own _IAutoAddStrategy_ and inject it into model (_AutoAddStrategy_ property). You can even support any custom attributes. Note that it's required to inherit from _DefaultAutoAddStrategy_ so you have access to some important protected methods.
 
 _ImplicitFallback_ property on _AutoAddStrategy_ allows you to setup _ImplicitFields_ behavior for not recognized types (which don't have attributes and can't be treated as tuples).
@@ -36,6 +30,14 @@ By default subtypes are automatically registered to their base types as with Pro
 You can use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with dependencies included. Then you can transfer _RuntimeTypeModel.Types_ (with _Serialize<Type[]>_) to another _RuntimeTypeModel_ where you call _InitializeWithExactTypes_ to load all the types in the same order so they have the same keys.
 
 Look via _IntelliSense_ to find additional settings like you can disable some of default behaviors.
+
+
+#### Implicit Fields
+This option is enabled by default for SerializableType attribute. 
+
+Properties that can't be set will not be added with ImplicitFields.
+
+Added more ImplicitFields options.
 
 ## Platforms
 Everything is the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
