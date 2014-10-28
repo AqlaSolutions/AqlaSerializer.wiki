@@ -25,7 +25,7 @@ This thing has been refactored out of _RuntimeTypeModel_. You can create your ow
 
 _ImplicitFallback_ property on _AutoAddStrategy_ allows you to setup _ImplicitFields_ behavior for not recognized types (which don't have attributes and can't be treated as tuples).
 
-By default subtypes are automatically registered to their base types as with ProtoInclude attribute (if they were not registered before). All member types are automatically registered too.
+By default subtypes are automatically registered to their base types as with _ProtoInclude_ attribute (if they were not registered before). All member types are automatically registered too.
 
 You can use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with dependencies included. Then you can transfer _RuntimeTypeModel.Types_ (with _Serialize<Type[]>_) to another _RuntimeTypeModel_ where you call _InitializeWithExactTypes_ to load all the types in the same order so they have the same keys.
 
