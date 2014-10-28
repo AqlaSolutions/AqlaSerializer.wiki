@@ -24,17 +24,17 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 This option is enabled by default for SerializableType attribute.
 
 ### Default behavior for adding types
-This thing has been refactored out of RuntimeTypeModel. You can create your own IAutoAddStrategy and inject it into model (AutoAddStrategy property). You can even support any custom attributes. Note that it's required to inherit from DefaultAutoAddStrategy so you have access to some important protected methods.
+This thing has been refactored out of _RuntimeTypeModel_. You can create your own _IAutoAddStrategy _and inject it into model (_AutoAddStrategy_ property). You can even support any custom attributes. Note that it's required to inherit from _DefaultAutoAddStrategy _so you have access to some important protected methods.
 
-Use TypeModel.DefaultAutoAddStrategy to get DefaultAutoAddStrategy that is used in TypeModel.Default.
+Use _TypeModel.DefaultAutoAddStrategy_ to get DefaultAutoAddStrategy that is used for _TypeModel.Default_.
 
-ImplicitFallback property on AutoAddStrategy allows you to setup ImplicitFields behavior for not recognized types (which don't have attributes and can't be treated as tuples).
+_ImplicitFallback _property on _AutoAddStrategy_ allows you to setup _ImplicitFields_ behavior for not recognized types (which don't have attributes and can't be treated as tuples).
 
 By default all subtypes are automatically registered in base types as with ProtoInclude attribute (if they were not registered before). 
 
-Also by default all member types are automatically registered too. So you can use RuntimeTypeModel.Add(Assembly) or Add(Type[]) to add all types with dependencies included. Then you can transfer RuntimeTypeModel.Types (with Serialize<Type[]>) to another RuntimeTypeModel where you call InitializeWithExactTypes to load all the types in the same order so they have the same keys.
+Also by default all member types are automatically registered too. So you can use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with dependencies included. Then you can transfer _RuntimeTypeModel.Types_ (with _Serialize<Type[]>_) to another RuntimeTypeModel where you call _InitializeWithExactTypes_ to load all the types in the same order so they have the same keys.
 
-You can disable some default behaviors with DefaultAutoAddStrategy.DisableXXX properties.
+DefaultAutoAddStrategy have some additional settings, just look through IntelliSense. For an example you can disable some of default behaviors.
 
 ## Platforms
 Everything the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
