@@ -7,4 +7,4 @@ I accept pull requests. By submitting your code (including tests) you agree that
 
 If you are not sure whether your pull request will be accepted please contact me preliminary.
 
-If you want to become a project contributor you should make a significant help to the project with pull requests first.
+If you want to become a project contributor you should provide a significant help to the project with pull requests first.
