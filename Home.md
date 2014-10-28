@@ -6,3 +6,19 @@ Basically this is a fork of well known [protobuf-net](https://github.com/mgravel
 
 AqlaSerializer project goal is not to make a Protocol Buffers compatible implementation but instead support all common .NET features.
 
+Usage is very simple; at the most basic level, simply read from a stream or write to a stream:
+
+	[SerializableType]
+	public class Person
+	{
+		public string Name { get; set; }
+		public int Age { get; set; }
+	}
+
+	// write to a file
+	Serializer.Serialize(outputStream, person);
+	
+	...
+	
+	// read from a file
+	var person = Serializer.Deserialize<Person>(inputStream);
