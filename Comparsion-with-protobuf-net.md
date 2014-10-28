@@ -21,7 +21,11 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 </table>
 
 ### Implicit Fields
-This option is enabled by default for SerializableType attribute.
+This option is enabled by default for SerializableType attribute. 
+
+Properties that can't be set will not be added with ImplicitFields.
+
+Added more ImplicitFields options.
 
 ### Default behavior for adding types
 This thing has been refactored out of _RuntimeTypeModel_. You can create your own _IAutoAddStrategy_ and inject it into model (_AutoAddStrategy_ property). You can even support any custom attributes. Note that it's required to inherit from _DefaultAutoAddStrategy_ so you have access to some important protected methods.
