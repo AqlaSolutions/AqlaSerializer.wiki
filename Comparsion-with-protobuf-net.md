@@ -5,8 +5,7 @@ Note that Protocol Buffers format restrictions still does not allow it to work i
 
 For Aqla attributes AsReference option is used by default.
 
-## Null support
-Now it's automatically used where possible. Data size overhead on this will be removed in V2 with new binary format.
+Also null support is automatically used where possible. Data size overhead on this will be removed in V2 with new binary format.
 
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. Legacy attributes are supported when you reference protobuf-net.dll.
@@ -40,7 +39,6 @@ Look via _IntelliSense_ to find additional settings like you can disable some of
 
 ## Platforms
 Everything is the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
-
 
 ## Other
 vdproj installation project has been removed.
