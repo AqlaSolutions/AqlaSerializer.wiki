@@ -79,4 +79,6 @@ Pseudo specification for the format:
 		...
 All special handling (lists, dictionaries) should be done inside the corresponding serializer class and written as a field data.
 
+The field numbering option is a global option per TypeModel. Either you need verisoning or not. There is no point to serialize some types with versioning and some without.
+
 A "patch" format when you serialize only modified properties is not designed yet but I think it will just use additional bit mask in header to specify what fields should be read.
