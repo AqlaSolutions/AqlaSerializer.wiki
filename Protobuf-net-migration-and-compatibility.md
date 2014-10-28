@@ -4,5 +4,4 @@ As AqlaSerializer is basically a fork of protobuf-net, it's checked against the 
 
 Be aware that so you can't serialize objects with protobuf-net and than deserialize them with AqlaSerializer. The same for an opposite.
 
-
-
+You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project.
