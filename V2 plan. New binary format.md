@@ -1,5 +1,5 @@
 Google Protocol Buffers format have a lot of problems when you want to serialize a .NET object. 
-It's not very suitable when you need a support for nulls (including null for field that should contain list), inheritance and references. Also it's focused on version compatibility but not everyone needs it.
+It's not very suitable when you need a support for nulls (including null in a field that should contain list), inheritance and references. Also it's focused on version compatibility but not everyone needs it.
 
 I decided to introduce my own format that will support these .NET features. 
 
