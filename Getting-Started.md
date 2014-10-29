@@ -2,7 +2,7 @@ To be able to use AqlaSerializer features you need to import its main namespace:
 
     using AqlaSerializer;
 
-## Hello World
+### Hello World
 
 The simplest way to get started is simply to write your data; for an example (I'll use C# for most examples):
 
@@ -38,7 +38,7 @@ That is a good start, but by itself is not enough. It is necessary to show that 
 
 By default all public properties are considered to be serializable.
 
-## Serializing Data
+### Serializing Data
 
 Since AqlaSerializer uses binary format, it is based heavily around the Stream class; this makes it possible to use with a wide variety of implementations simply. For an example, to write to a file:
 
@@ -53,7 +53,7 @@ Since AqlaSerializer uses binary format, it is based heavily around the Stream c
         Serializer.Serialize(file, person);
     }
 
-## Deserializing Data
+### Deserializing Data
 
 We also need to get our data back!
 
@@ -64,7 +64,7 @@ We also need to get our data back!
 
 This reads the data back from "person.bin". Note we need to tell it the type this time (the &lt;Person&gt;), but otherwise the code is very similar. 
 
-## Initialization
+### Initialization
 AqlaSerializer automatically adds types to its "registry" at a time of the first occurence. But some features (like automatic inheritance handling) require you to add all the involved types before they are going to be used in the serialization process. If something does not work, the first thing you should do is ensuring that you have a proper initialization in your code. You can setup automatic registration for types in your current assembly:
 
     Serializer.AddContracts(/* nonPublic: */ true);
@@ -75,7 +75,7 @@ If you add types for more than one assembly, ensure that you do this in the same
 
     Serializer.AddContracts(Assembly.Load("MyDataAssembly"), true);
 
-## Don't Like Attributes?
+### Don't Like Attributes?
 
 Everything that can be done with attributes can also be configured at runtime via RuntimeTypeModel. The Serializer.X methods are basically just shortcuts to RuntimeTypeModel.Default.X, so to manipulate the behaviour of Serializer.X, you must configure RuntimeTypeModel.Default. 
 
