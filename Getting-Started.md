@@ -60,13 +60,13 @@ This reads the data back from "person.bin". Note we need to tell it the type thi
 ## Initialization
 AqlaSerializer automatically adds types to its "registry" at a time of the first occurence. But some features (like automatic inheritance handling) require you to add all the involved types before they are going to be used in the serialization process. If something does not work, the first thing you should do is ensuring that you have a proper initialization in your code. You can setup automatic registration for types in your current assembly:
 
-    Serializer.AddContracts(nonPublic: true);
+    Serializer.AddContracts(/* nonPublic: */ true);
 
 This should be called only once. Just put it into your startup code.
 
-If you add types for more than one assembly, ensure that you do this in the same order each time. You can specify an assembly as the first argument:
+If you add types for more than one assembly, ensure that you do this in the same order each time. You can specify an assembly as a first argument:
 
-    Serializer.AddContracts(Assembly.Load("MyDataAssembly"), nonPublic: true);
+    Serializer.AddContracts(Assembly.Load("MyDataAssembly"), true);
 
 ***
 Examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
