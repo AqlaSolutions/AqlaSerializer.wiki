@@ -4,7 +4,7 @@ To be able to use AqlaSerializer features you need to import its main namespace:
 
 ## Hello World
 
-The simplest way to get started is simply to write your data; for an example (I'll use C# for most examples; sorry about that):
+The simplest way to get started is simply to write your data; for an example (I'll use C# for most examples):
 
     class Person 
     {
