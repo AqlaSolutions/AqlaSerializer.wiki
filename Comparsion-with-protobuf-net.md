@@ -34,6 +34,7 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 <tr><td>(Partial)NonSerializableMember</td><td>Proto(Partial)Ignore</td>
 <tr><td>(Before|After)(Des|S)erializationCallback</td><td>Proto(Before|After)(Des|S)erialization</td>
 <tr><td>SurrogateConverter</td><td>ProtoConverter</td>
+<tr><td>BinarySerializationBehavior</td><td>ProtoBehavior</td>
 </table>
 
 
