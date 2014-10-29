@@ -23,4 +23,4 @@ Usage is very simple; at the most basic level, simply read from a stream or writ
 	// read from a file
 	var person = Serializer.Deserialize<Person>(inputStream);
 
-**See also [Getting Started](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)**
+<div align=center><b>See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started">Getting Started</a></b></div>
