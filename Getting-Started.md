@@ -36,7 +36,7 @@ That is a good start, but by itself is not enough. It is necessary to show that 
         public string Line2 {get; set;}
     }
 
-By default all the public properties will be considered as serializable.
+By default all the public properties are considered as serializable.
 
 ## Serializing Data
 
