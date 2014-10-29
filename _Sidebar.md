@@ -4,7 +4,7 @@
 
 [**Comparsion with protobuf net**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparsion-with-protobuf-net)
 
-[**Protobuf net migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protobuf-net-migration)
+[**Protobuf-net migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protobuf-net-migration)
 
 [**Protocol Buffers compatibility**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility)
 
