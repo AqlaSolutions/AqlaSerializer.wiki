@@ -81,7 +81,7 @@ Everything that can be done with attributes can also be configured at runtime vi
 
 ### Support
 
-If you have questions it's recommended to ask them on [StackOverflow](http://stackoverflow.com) and mention that protobuf-net tag so people who does not know about AqlaSerializer can still help you with their knowledge of protobuf-net.
+If you have questions it's recommended to ask them on [StackOverflow](http://stackoverflow.com) and mention "protobuf-net" tag so people who does not know about AqlaSerializer can still help you with their knowledge of protobuf-net.
 
 ***
 Some examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
