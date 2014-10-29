@@ -81,7 +81,9 @@ Everything that can be done with attributes can also be configured at runtime vi
 
 ### Support
 
-If you have questions it's recommended to ask them on [StackOverflow](http://stackoverflow.com) and mention "protobuf-net" tag so people who does not know about AqlaSerializer can still help you with their knowledge of protobuf-net.
+If you have questions it's recommended to ask them on [StackOverflow](http://stackoverflow.com) and mention "protobuf-net" tag so people who does not know about AqlaSerializer yet can still help you with their knowledge of protobuf-net. If some feature is supported in protobuf-net then it's highly possible that it's supported in AqlaSerializer too so if you can't find some information just google the same but with "protobuf-net" keyword.
+
+Oh, and there is some documentation in the xmldoc comments which are shown within IntelliSense tips.
 
 ***
 Some examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
