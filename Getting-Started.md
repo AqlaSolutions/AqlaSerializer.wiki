@@ -62,7 +62,7 @@ AqlaSerializer automatically adds types to its "registry" at a time of the first
 
     Serializer.AddContracts(nonPublic: true);
 
-This should be called only once. Just put it to your startup code.
+This should be called only once. Just put it into your startup code.
 
 If you add types for more than one assembly ensure that you do this in the same order each time. You can specify an assembly as the first argument:
 
