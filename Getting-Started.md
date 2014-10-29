@@ -88,5 +88,7 @@ If you have questions it's recommended to ask them on [StackOverflow](http://sta
 Oh, and there is some documentation in the xmldoc comments which are shown within IntelliSense tips.
 
 See also samples and test projects in the source code.
+
+You can post found isses in the corresponding [section](https://github.com/AqlaSolutions/AqlaSerializer/issues).
 ***
 Some examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
