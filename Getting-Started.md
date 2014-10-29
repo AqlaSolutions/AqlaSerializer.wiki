@@ -75,7 +75,7 @@ You can specify an assembly as a first argument:
 
     Serializer.AddContracts(Assembly.Load("MyDataAssembly"), true);
 
-If you add types for more than one assembly, ensure that you do this in the same order each time.
+If you register types for more than one assembly, ensure that you do this in the same order each time.
 
 ### Don't Like Attributes?
 
