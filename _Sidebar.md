@@ -1,3 +1,3 @@
-[About AqlaSerializer](https://github.com/AqlaSolutions/AqlaSerializer/wiki)
+[**About AqlaSerializer**](https://github.com/AqlaSolutions/AqlaSerializer/wiki)
 
-[Getting Started](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
+[**Getting Started**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
