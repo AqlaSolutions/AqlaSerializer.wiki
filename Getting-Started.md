@@ -1,3 +1,7 @@
+To be able to use AqlaSerializer features you need to import its main namespace:
+
+    using AqlaSerializer;
+
 ## Hello World
 
 The simplest way to get started is simply to write your data; for an example (I'll use C# for most examples; sorry about that):
@@ -18,13 +22,16 @@ The simplest way to get started is simply to write your data; for an example (I'
 That is a good start, but by itself is not enough. It is necessary to show that we intend this type to be serialized (i.e. that it is a data contract):
 
     [SerializableType]
-    class Person {
+    class Person
+    {
         public int Id { get; set; }
         public string Name { get; set: }
         public Address Address { get; set; }
     }
+
     [SerializableType]
-    class Address {
+    class Address
+    {
         public string Line1 {get; set;}
         public string Line2 {get; set;}
     }
