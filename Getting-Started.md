@@ -77,7 +77,7 @@ If you add types for more than one assembly, ensure that you do this in the same
 
 ## Don't Like Attributes?
 
-Everything that can be done with attributes can also be configured at runtime via RuntimeTypeModel. The Serializer.* methods are basically just shortcuts to RuntimeTypeModel.Default.*, so to manipulate the behaviour of Serializer.*, you must configure RuntimeTypeModel.Default. 
+Everything that can be done with attributes can also be configured at runtime via RuntimeTypeModel. The Serializer.X methods are basically just shortcuts to RuntimeTypeModel.Default.X, so to manipulate the behaviour of Serializer.X, you must configure RuntimeTypeModel.Default. 
 
 ***
 Some examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
