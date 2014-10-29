@@ -8,12 +8,12 @@ AqlaSerializer project goal is not to make a Protocol Buffers compatible impleme
 
 Usage is very simple; at the most basic level, simply read from a stream or write to a stream:
 
-	[SerializableType]
-	public class Person
+	class Person 
 	{
-		public string Name { get; set; }
-		public int Age { get; set; }
+	    public int Id { get; set; }
+	    public string Name { get; set: }
 	}
+
 
 	// write to a file
 	Serializer.Serialize(outputStream, person);
@@ -22,3 +22,5 @@ Usage is very simple; at the most basic level, simply read from a stream or writ
 	
 	// read from a file
 	var person = Serializer.Deserialize<Person>(inputStream);
+
+See also [Getting Started](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
