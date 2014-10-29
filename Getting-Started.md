@@ -76,4 +76,4 @@ If you add types for more than one assembly, ensure that you do this in the same
     Serializer.AddContracts(Assembly.Load("MyDataAssembly"), true);
 
 ***
-Examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
+Some examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
