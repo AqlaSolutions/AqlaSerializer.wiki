@@ -3,7 +3,7 @@ It was absolutely broken in protobuf-net. Think AqlaSerializer is a solution.
 
 Note that Protocol Buffers format restrictions still does not allow it to work in some cases. It will be improved in V2. Also do not try to reference tuple class instances from inside them. However things are much better when compared to protobuf-net.
 
-For Aqla attributes AsReference option is used by default.
+For Aqla and third party attributes AsReference option is used by default.
 
 Also null support is automatically used where possible. Data size overhead on this will be removed in V2 with the new binary format.
 
