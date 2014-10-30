@@ -11,7 +11,7 @@ Also null support is automatically used where possible. Data size overhead on th
 #### Default behavior
 This thing has been refactored out of _RuntimeTypeModel_. You can create your own _IAutoAddStrategy_ and inject it into model (_AutoAddStrategy_ property). You can even support any custom attributes. Note that it's required to inherit from _DefaultAutoAddStrategy_ so you have access to some important protected methods.
 
-_ImplicitFallback_ property on _AutoAddStrategy_ allows you to setup _ImplicitFields_ behavior for not recognized types (which don't have attributes and can't be treated as tuples).
+_ImplicitFallbackMode_ property on _AutoAddStrategy_ allows you to setup _ImplicitFields_ behavior for not recognized types (which don't have attributes and can't be treated as tuples).
 
 By default subtypes are automatically registered to their base types as with _ProtoInclude_ attribute (if they were not registered before). All member types are automatically registered too.
 
@@ -29,6 +29,9 @@ Look via _IntelliSense_ to find additional settings like you can disable some of
 This option is enabled by default for SerializableType attribute. 
 Properties that can't be set will not be added with ImplicitFields.
 Added more ImplicitFields options.
+
+#### System.Serializable attribute
+You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property so it will use ImplicitFields.AllFields mode.
 
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. Legacy attributes are supported when you reference protobuf-net.dll.
