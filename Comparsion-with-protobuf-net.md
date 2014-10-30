@@ -31,7 +31,7 @@ Properties that can't be set will not be added with ImplicitFields.
 Added more ImplicitFields options.
 
 #### System.Serializable attribute
-You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property so it will use ImplicitFields.AllFields mode.
+You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property. For this attribute ImplicitFields.AllFields mode is used.
 
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. Legacy attributes are supported when you reference protobuf-net.dll.
