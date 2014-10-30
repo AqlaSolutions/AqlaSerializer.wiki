@@ -21,6 +21,8 @@ Because subtypes have automatically generated field numbers it's required to exp
 
 As an alternative you can just add types in the same order for both _RuntimeTypeModels_ or specify derived types field numbers with _SerializeDerivedType_ attribute.
 
+When you use precompile subtype numbers are baked into dll, so import/export is only for _RuntimeTypeModel_ .
+
 Look via _IntelliSense_ to find additional settings like you can disable some of default behaviors.
 
 #### Implicit Fields
