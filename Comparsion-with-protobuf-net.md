@@ -17,7 +17,7 @@ By default subtypes are automatically registered to their base types as with _Pr
 
 Use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with all dependencies included. 
 
-Because subtypes have automatically generated field numbers it's required to export/import them if you want to setup second _RuntimeTypeModel_ to "understand" the first: _Serialize(ExportTypeRelations()) - ImportTypeRelations(Deserialize())_ . All the subtypes are imported in the correct order so they have the same field numbers as in their original model. Remember that the import/export functionality does not synchronize fields but only subtypes. The point of this is the fact that property numbers don't depend on the type adding order but subtype numbers do.
+Because subtypes have automatically generated field numbers it's required to export/import them if you want your _RuntimeTypeModels_ to "understand" each other: _Serialize(ExportTypeRelations()) - ImportTypeRelations(Deserialize())_ . All the subtypes are imported in the correct order so they have the same field numbers as in their original model. Remember that the import/export functionality does not synchronize fields but only subtypes. The point of this is the fact that property numbers don't depend on the type adding order but subtype numbers do.
 
 As an alternative you can just add types in the same order for both _RuntimeTypeModels_ or specify derived types field numbers with _SerializeDerivedType_ attribute.
 
