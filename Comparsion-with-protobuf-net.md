@@ -15,7 +15,11 @@ _ImplicitFallback_ property on _AutoAddStrategy_ allows you to setup _ImplicitFi
 
 By default subtypes are automatically registered to their base types as with _ProtoInclude_ attribute (if they were not registered before). All member types are automatically registered too.
 
-You can use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with dependencies included. Then you can transfer _RuntimeTypeModel.Types_ (with _Serialize<Type[]>_) to another _RuntimeTypeModel_ where you call _InitializeWithExactTypes_ to load all the types in the same order so they have the same keys.
+Use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with all dependencies included. 
+
+Because subtypes have automatically generated field numbers it's required to export/import them to another _RuntimeTypeModel_ . So the way is:  _Serialize(ExportTypeRelations()) - ImportTypeRelations(Deserialize())_ . All the subtypes are imported in the correct order so they have the same field numbers as in their original model. Remember that the import/export functionality does not synchronize fields but only subtypes. The point of this is the fact that field numbers don't depend on the type adding order but subtypes do.
+
+As an alternative you can just add types in the same order for both _RuntimeTypeModels_ or specify derived types field numbers with _SerializeDerivedType_ attribute.
 
 Look via _IntelliSense_ to find additional settings like you can disable some of default behaviors.
 
