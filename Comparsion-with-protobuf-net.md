@@ -1,3 +1,5 @@
+In short, protobuf-net serializes <b>data</b>; AqlaSerializer is intended to serialize <b>objects</b>. 
+
 ##  Reference tracking
 It was absolutely broken in protobuf-net. Think AqlaSerializer is a solution. 
 
