@@ -1,4 +1,4 @@
-In short, protobuf-net serializes <b>data</b>; AqlaSerializer is intended to serialize <b>objects</b>. 
+In short, protobuf-net serializes <b>data</b>; AqlaSerializer is intended to serialize <b>objects</b>. What the difference? Data serializers don't care much about language runtime specifics like references, inheritance, etc. In contrast, an object serializer should ensure that deserialized objects are equal taking into account important language specifics.
 
 ##  Reference tracking
 It was absolutely broken in protobuf-net. Think AqlaSerializer is a solution. 
