@@ -9,6 +9,8 @@ For Aqla and third party attributes AsReference option is used by default.
 
 Also null support is automatically used where possible. Data size overhead on this will be removed in V2 with the new binary format.
 
+Null arrays and lists are not treated the same anymore (may be not released yet, see commits).
+
 ### Adding types
 #### Default behavior
 This thing has been refactored out of _RuntimeTypeModel_. You can create your own _IAutoAddStrategy_ and inject it into model (_AutoAddStrategy_ property). You can even support any custom attributes. Note that it's required to inherit from _DefaultAutoAddStrategy_ so you have access to some important protected methods.
