@@ -1,6 +1,6 @@
 I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net attributes. 
 
-AqlaSerializer attributes have improved behavior which you need to take into account: [SerializableType] assumes ImplicitFields behavior by default which means all properties of type are considered serializable automatically (even with no explicit [SerializableMember] attributes). You can change this with SerializableType.ImplicitFields property.
+AqlaSerializer attributes have improved behavior which you need to take into account: [SerializableType] assumes ImplicitFields behavior by default which means all properties of type are considered serializable automatically (even with no explicit [SerializableMember] attribute). You can change this with SerializableType.ImplicitFields property.
 
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same as it passes practically all protobuf-net tests which are not related to its write format.
 
