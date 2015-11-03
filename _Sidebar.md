@@ -2,7 +2,7 @@
 
 [**Getting Started**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
 
-[**Comparsion with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparsion-with-protobuf-net)
+[**Comparsion with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparsion-with-protobuf-net-and-migration)
 
 [**Protobuf-net migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protobuf-net-migration)
 
