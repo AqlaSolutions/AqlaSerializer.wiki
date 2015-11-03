@@ -11,16 +11,6 @@ Also null support is automatically used where possible. Data size overhead on th
 
 Null arrays (lists) are not treated as empty anymore.
 
-### Adding types
-
-Use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with all dependencies included. 
-
-Because subtypes have automatically generated field numbers it's required to export/import them if you want your _RuntimeTypeModels_ to "understand" each other: _Serialize(ExportTypeRelations()) - ImportTypeRelations(Deserialize())_ . All the subtypes are imported in the correct order so they have the same field numbers as in their original model. Remember that the import/export functionality does not synchronize fields but only subtypes. The point of this is the fact that property numbers don't depend on the type adding order but subtype numbers do.
-
-As an alternative you can just add types in the same order for both _RuntimeTypeModels_ or specify derived types field numbers with _SerializeDerivedType_ attribute.
-
-Precompilation bakes subtype numbers into dll so import/export is only needed for _RuntimeTypeModel_ .
-
 #### Implicit Fields
 AqlaSerializer new attributes have improved behavior which you need to take into account when migrating: _SerializableType_ assumes _ImplicitFields_ behavior by default which means all properties of type are considered serializable automatically (even with no explicit _SerializableMember_ attribute). You can change this with _SerializableType.ImplicitFields_ property.
 
@@ -28,12 +18,8 @@ The legacy attributes are not affected by this.
 
 And there are more _ImplicitFields_ options are available now.
 
-#### System.Serializable attribute
-You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property. For this attribute ImplicitFields.AllFields mode is used. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project.
-
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll.
-
 
 <table>
 <tr><th>AqlaSerializer.dll</th><th>protobuf-net.dll</th>
@@ -45,6 +31,8 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 <tr><td>SurrogateConverter</td><td>ProtoConverter</td>
 <tr><td>BinarySerializationBehavior</td><td>ProtoBehavior</td>
 </table>
+
+Attributes behavior is controlled by a current <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior">auto-add behavior</a>.
 
 ## Tests
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
