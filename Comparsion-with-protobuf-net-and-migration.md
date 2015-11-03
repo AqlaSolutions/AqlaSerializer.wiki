@@ -9,7 +9,7 @@ For Aqla and third party attributes AsReference option is used by default.
 
 Also null support is automatically used where possible. Data size overhead on this will be removed in V2 with the new binary format.
 
-Null arrays (lists) are not treated the same anymore.
+Null arrays (lists) are not treated as empty anymore.
 
 ### Adding types
 
