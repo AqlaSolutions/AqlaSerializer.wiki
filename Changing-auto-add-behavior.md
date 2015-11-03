@@ -10,4 +10,4 @@ The `ImplicitFallbackMode` property allows you to setup `ImplicitFields` behavio
 
 Look via _IntelliSense_ to find other additional settings.
 
-You can create your own `IAutoAddStrategy` and inject it into model (`AutoAddStrategy` property). You can even support any custom attributes. Note that it's required to inherit from `DefaultAutoAddStrategy` so you have access to some important protected methods. But please don't try to hot-swap `AutoAddStrategy` between adding related types to avoid unpredictable side effects.
+You can create your own `IAutoAddStrategy` and inject it into model (`AutoAddStrategy` property). You can even support any custom attributes. Note that it's required to inherit from `DefaultAutoAddStrategy` so you have access to some important protected methods. To avoid unpredictable side effects please don't try to hot-swap `AutoAddStrategy` between adding related (via inheritance or composition) types.
