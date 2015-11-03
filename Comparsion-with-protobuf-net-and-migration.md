@@ -11,13 +11,6 @@ Also null support is automatically used where possible. Data size overhead on th
 
 Null arrays (lists) are not treated as empty anymore.
 
-#### Implicit Fields
-AqlaSerializer new attributes have improved behavior which you need to take into account when migrating: _SerializableType_ assumes _ImplicitFields_ behavior by default which means all properties of type are considered serializable automatically (even with no explicit _SerializableMember_ attribute). You can change this with _SerializableType.ImplicitFields_ property.
-
-The legacy attributes are not affected by this.
-
-And there are more _ImplicitFields_ options are available now.
-
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll.
 
@@ -33,6 +26,13 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 </table>
 
 Attributes behavior is controlled by a current <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior">auto-add behavior</a>.
+
+#### Implicit Fields
+AqlaSerializer new attributes have improved behavior which you need to take into account when migrating: `SerializableType` assumes `ImplicitFields` behavior by default which means all properties of type are considered serializable automatically (even with no explicit `SerializableMember` attribute). You can change this with `SerializableType.ImplicitFields` property.
+
+The legacy attributes are not affected by this.
+
+And there are more `ImplicitFields` options are available now.
 
 ## Tests
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
