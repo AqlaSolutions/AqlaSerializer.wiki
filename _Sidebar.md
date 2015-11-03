@@ -4,8 +4,6 @@
 
 [**Comparsion with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparsion-with-protobuf-net-and-migration)
 
-[**Protobuf-net migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protobuf-net-migration)
-
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
 [**Batch types registration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Batch-types-registration)
