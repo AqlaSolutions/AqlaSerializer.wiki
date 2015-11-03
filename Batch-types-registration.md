@@ -1,6 +1,6 @@
 Use `RuntimeTypeModel.Add(Assembly)` or `Add(Type[])` to add all types with all dependencies included. 
 
-This can be especially usable when you prepare a model for compilation.
+This can be especially usable when you prepare your model for compilation.
 
 Because subtypes have automatically generated field numbers it's required to export/import them if you want your `RuntimeTypeModel`s to "understand" each other: `Serialize(ExportTypeRelations()) - ImportTypeRelations(Deserialize())` . All the subtypes are imported in the correct order so they have the same field numbers as in their original model. Remember that the import/export functionality does not synchronize fields but only subtypes. The point of this is the fact that property numbers don't depend on the type adding order but subtype numbers do.
 
