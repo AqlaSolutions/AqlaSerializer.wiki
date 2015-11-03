@@ -6,6 +6,8 @@
 
 [**Protobuf-net migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protobuf-net-migration)
 
+[**Changing auto-add behavior*](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
+
 [**Protocol Buffers compatibility**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility)
 
 [**Platforms**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Platforms)
