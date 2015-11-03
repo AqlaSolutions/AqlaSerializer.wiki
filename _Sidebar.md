@@ -8,6 +8,8 @@
 
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
+[**Batch types registration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Batch-types-registration)
+
 [**Protocol Buffers compatibility**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility)
 
 [**Platforms**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Platforms)
