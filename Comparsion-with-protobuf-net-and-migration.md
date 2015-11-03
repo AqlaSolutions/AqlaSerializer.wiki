@@ -35,10 +35,13 @@ Properties that can't be set will not be added with ImplicitFields.
 Added more ImplicitFields options.
 
 #### System.Serializable attribute
-You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property. For this attribute ImplicitFields.AllFields mode is used.
+You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property. For this attribute ImplicitFields.AllFields mode is used. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project.
 
 ## Attributes
-To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. Legacy attributes are supported when you reference protobuf-net.dll.
+To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll.
+
+AqlaSerializer attributes have improved behavior which you need to take into account when migrating: [SerializableType] assumes ImplicitFields behavior by default which means all properties of type are considered serializable automatically (even with no explicit [SerializableMember] attribute). You can change this with SerializableType.ImplicitFields property.
+
 <table>
 <tr><th>AqlaSerializer.dll</th><th>protobuf-net.dll</th>
 <tr><td>SerializableType</td><td>ProtoContract</td>
@@ -50,6 +53,11 @@ To allow users reference both protobuf-net dll and AqlaSerializer I introduced n
 <tr><td>BinarySerializationBehavior</td><td>ProtoBehavior</td>
 </table>
 
+## Tests
+As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
+
+## Compatibility
+Be aware that you can't serialize objects with protobuf-net and than deserialize them with AqlaSerializer. The same for an opposite. V1 still uses Google Protocol Buffers binary protocol but that's going to be changed in V2 because we target .NET in 1st place and can optimize for it.
 
 ## Platforms
 Everything is the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
