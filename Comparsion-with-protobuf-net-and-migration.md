@@ -9,15 +9,9 @@ For Aqla and third party attributes AsReference option is used by default.
 
 Also null support is automatically used where possible. Data size overhead on this will be removed in V2 with the new binary format.
 
-Null arrays and lists are not treated the same anymore (may be not released yet, see commits).
+Null arrays and lists are not treated the same anymore.
 
 ### Adding types
-#### Default behavior
-This thing has been refactored out of _RuntimeTypeModel_. You can create your own _IAutoAddStrategy_ and inject it into model (_AutoAddStrategy_ property). You can even support any custom attributes. Note that it's required to inherit from _DefaultAutoAddStrategy_ so you have access to some important protected methods.
-
-_ImplicitFallbackMode_ property on _AutoAddStrategy_ allows you to setup _ImplicitFields_ behavior for not recognized types (which don't have attributes and can't be treated as tuples).
-
-By default subtypes are automatically registered to their base types as with _ProtoInclude_ attribute (if they were not registered before). All member types are automatically registered too.
 
 Use _RuntimeTypeModel.Add(Assembly)_ or _Add(Type[])_ to add all types with all dependencies included. 
 
@@ -27,12 +21,12 @@ As an alternative you can just add types in the same order for both _RuntimeType
 
 Precompilation bakes subtype numbers into dll so import/export is only needed for _RuntimeTypeModel_ .
 
-Look via _IntelliSense_ to find additional settings like you can disable some of default behaviors.
-
 #### Implicit Fields
-This option is enabled by default for SerializableType attribute. 
-Properties that can't be set will not be added with ImplicitFields.
-Added more ImplicitFields options.
+AqlaSerializer new attributes have improved behavior which you need to take into account when migrating: _SerializableType_ assumes _ImplicitFields_ behavior by default which means all properties of type are considered serializable automatically (even with no explicit _SerializableMember_ attribute). You can change this with _SerializableType.ImplicitFields_ property.
+
+The legacy attributes are not affected by this.
+
+And there are more _ImplicitFields_ options are available now.
 
 #### System.Serializable attribute
 You can enable _System.Serializable_ attribute support by modifying _DefaultAutoAddStrategy.AcceptableAttributes_ property. For this attribute ImplicitFields.AllFields mode is used. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project.
@@ -40,7 +34,6 @@ You can enable _System.Serializable_ attribute support by modifying _DefaultAuto
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll.
 
-AqlaSerializer attributes have improved behavior which you need to take into account when migrating: [SerializableType] assumes ImplicitFields behavior by default which means all properties of type are considered serializable automatically (even with no explicit [SerializableMember] attribute). You can change this with SerializableType.ImplicitFields property.
 
 <table>
 <tr><th>AqlaSerializer.dll</th><th>protobuf-net.dll</th>
