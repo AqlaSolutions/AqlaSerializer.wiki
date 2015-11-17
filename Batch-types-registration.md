@@ -1,4 +1,4 @@
-Use `RuntimeTypeModel.Add(Assembly)` or `Add(Type[])` to add all types with all dependencies included. 
+Use `RuntimeTypeModel.Add(Assembly)` or `Add(Type[])` to add all types (marked with attributes) with all dependencies included. 
 
 This can be especially usable when you prepare your model for compilation.
 
