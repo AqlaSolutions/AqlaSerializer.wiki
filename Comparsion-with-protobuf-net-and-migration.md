@@ -5,7 +5,7 @@ It was absolutely broken in protobuf-net. Are you tired of endless ProtoExceptio
 
 Note that there are still a few minor issues and it's hard to deal with references to immutable types from inside them. However things are much better when compared to protobuf-net.
 
-For Aqla and third party attributes AsReference option is used by default.
+For Aqla and third party attributes `AsReference` option is used by default.
 
 Also null support is automatically used where possible.
 
