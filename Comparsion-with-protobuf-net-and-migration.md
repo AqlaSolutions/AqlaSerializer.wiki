@@ -41,7 +41,7 @@ As AqlaSerializer is basically a fork of protobuf-net, it's checked against the 
 Be aware that you can't serialize objects with protobuf-net and than deserialize them with AqlaSerializer. The same for an opposite. V1 still uses Google Protocol Buffers binary protocol but that's going to be changed in V2 because we target .NET in 1st place and can optimize for it. See <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility">the dedicated wiki page</a>.
 
 ## Platforms
-Everything is the same as in protobuf-net but support for CF 2, CF 3.5 and .NET 1.1 has been dropped.
+Everything is the same as in protobuf-net but support for CF 2, CF 3.5, Windows Phone 7 and .NET 1.1 has been dropped.
 
 ## Other
 vdproj installation project has been removed.
