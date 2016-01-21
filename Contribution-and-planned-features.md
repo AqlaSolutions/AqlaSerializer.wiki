@@ -4,7 +4,8 @@ I accept pull requests. By submitting your code (including tests) you agree that
 
 1. Nested collections
 2. Compact "no-versioning" mode which removes all the field headers from the output.
-3. [Objects tree comparsion](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Plan.-Objects-tree-comparsion)
+3. Implement `NetObjectsHelpers` fuctionality pre-compilation.
+4. [Objects tree comparsion](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Plan.-Objects-tree-comparsion)
 
 If you are not sure whether your pull request will be accepted please contact me preliminary.
 
