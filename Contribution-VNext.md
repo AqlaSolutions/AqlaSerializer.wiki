@@ -2,7 +2,8 @@ I accept pull requests. By submitting your code (including tests) you agree that
 
 **What's in the "to do" list?**
 
-[Objects tree comparsion](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Plan.-Objects-tree-comparsion)
+1. Compact "no-versioning" mode which removes all the field headers from the output.
+2. [Objects tree comparsion](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Plan.-Objects-tree-comparsion)
 
 If you are not sure whether your pull request will be accepted please contact me preliminary.
 
