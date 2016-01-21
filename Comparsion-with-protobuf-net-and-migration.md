@@ -38,7 +38,9 @@ And there are more `ImplicitFields` options are available now.
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
 
 ## Compatibility
-Be aware that you can't serialize objects with protobuf-net and than deserialize them with AqlaSerializer. The same for an opposite. AqlaSerializer V1 still uses Google Protocol Buffers binary protocol and will be supported in "compatibility mode" in next versions (you can't just take any proto definition and deserialize it but you can make the definition in AqlaSerializer and it will work on both sides). Also the Protocol Buffers format support may be dropped in very future versions because we target .NET in 1st place and will optimize for it. See <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility">the dedicated wiki page</a>.
+Be aware that you can't directly serialize objects with protobuf-net and than deserialize them with AqlaSerializer and opposite even in "Protocol Buffers compatibility mode" which will be available in V2: the generated proto definition will be different. So you should take AqlaSerializer's version and generate classes on protobuf-net side.
+
+See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility">Protocol Buffers support page</a>.
 
 ## Platforms
 Everything is the same as in protobuf-net but support for CF 2, CF 3.5, Windows Phone 7 and .NET 1.1 has been dropped.
