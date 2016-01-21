@@ -12,6 +12,6 @@
 
 [**Platforms**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Platforms)
 
-[**Contribution/Planned features**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Contribution-and-planned-features)
+[**Contribution / Planned features**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Contribution-and-planned-features)
 
 [**Authors**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Authors)
