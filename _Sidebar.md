@@ -2,7 +2,7 @@
 
 [**Getting Started**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
 
-[**Comparsion with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparison-with-protobuf-net-and-migration)
+[**Comparison with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparison-with-protobuf-net-and-migration)
 
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
