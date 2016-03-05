@@ -4,6 +4,8 @@
 
 [**Comparison with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparison-with-protobuf-net-and-migration)
 
+[**Versioning and field numbers**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Versioning-and-field-numbers)
+
 [**Member formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats)
 
 [**Collection formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collection-formats)
