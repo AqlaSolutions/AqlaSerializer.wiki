@@ -12,7 +12,7 @@ Both mappers are also extendable, you can pass your custom handlers to their def
 
 Also you may implement your own custom `IAutoAddStrategy`; note that it's required to inherit `AutoAddStrategy` so you have an access to required protected methods.
 
-In previous versions the default implementation of `AutoAddStrategy` had `DefaultAutoAddStrategy` class name.
+In previous versions the default implementation of `IAutoAddStrategy` had `DefaultAutoAddStrategy` class name.
 
 #### System.Serializable attribute
 You can enable `System.Serializable` attribute support by modifying `AutoAddStrategy.AcceptableAttributes` property. For this attribute `ImplicitFields.AllFields` mode is used.
