@@ -23,7 +23,7 @@ Each derived types is registered on its base type as an additional field which h
     [SerializeDerivedType(1, typeof(Person))]
     class EntityBase
     {
-        [SerializableMember(2)] // tag 1 is used by Person
+        [SerializableMember(2)] // tag 1 is already in use for Person
         public int Id { get; set; }
     }
 
@@ -31,7 +31,7 @@ Each derived types is registered on its base type as an additional field which h
     [SerializeDerivedType(1, typeof(Customer))]
     class Person : EntityBase
     {
-        [SerializableMember(2)]  // tag 1 is used by Customer
+        [SerializableMember(2)]  // tag 1 is already in use for Customer
         public string Name { get; set; }
     }
 
