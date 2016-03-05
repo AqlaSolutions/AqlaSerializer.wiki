@@ -37,7 +37,8 @@ Or using code mapping:
 
 Or using code mapping:
 
-    model.Add(typeof(Foo), true)[5].SetSettings(x => x.V.Format = ValueFormat.Reference);
+    model.Add(typeof(Foo), true)[5]
+        .SetSettings(x => x.V.Format = ValueFormat.Reference);
 
 ##### For collection members it may be overridden like this:
 
@@ -51,7 +52,9 @@ Or using code mapping:
 
 Or using code mapping:
 
-    model.Add(typeof(Foo), true)[5].SetSettings(x => x.V.Format = ValueFormat.Reference, /* nested level: */ 1);
+    model.Add(typeof(Foo), true)[5]
+        .SetSettings(x => x.V.Format = ValueFormat.Reference,
+             /* nested level: */ 1);
 
 
 When a mode is not specified it's determined automatically:
