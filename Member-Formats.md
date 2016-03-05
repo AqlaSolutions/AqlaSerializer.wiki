@@ -47,8 +47,8 @@ Or using code mapping:
     [SerializableType]
     class Foo
     {
-         [SerializableMember(5)]
-         [SerializableMemberNested(/* nested level: */ 1, ValueFormat.Reference)]
+         [SerializableMember(5)] // List<Person>
+         [SerializableMemberNested(/* nested level: */ 1, ValueFormat.Reference)] // Person
          public List<Person> PersonData {get; set; }
     }
 
