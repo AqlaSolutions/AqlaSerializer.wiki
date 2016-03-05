@@ -83,5 +83,3 @@ Members mapped with `[ProtoMember]` attributes have special rules applied:
 <tr><td>false</td><td>nullable struct</td><td>MinimalEnhancement</td>
 <tr><td>false</td><td>struct</td><td>Compact</td>
 </table>
-
-\* If such type have no `DefaultFormat` specified a default type format from the previous table will be used.
