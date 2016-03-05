@@ -71,7 +71,8 @@ Or using code mapping:
 
 Or using code mapping:
 
-    model.Add(typeof(Foo), true)[5].SetSettings(x => x.V.Collection.Format = CollectionFormat.ProtobufNotPacked);
+    model.Add(typeof(Foo), true)[5]
+        .SetSettings(x => x.V.Collection.Format = CollectionFormat.ProtobufNotPacked);
     model.Add(typeof(Foo), true)[5]
         .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
              /* nested level: */ 1);
