@@ -2,7 +2,7 @@ I accept pull requests. By submitting your code (including tests) you agree that
 
 **What's in the "to do" list?**
 
-1. Complete <a href="https://github.com/AqlaSolutions/AqlaSerializer/issues/5">V2 TODO list</a>.
+1. Complete the <a href="https://github.com/AqlaSolutions/AqlaSerializer/issues/5">V2 TODO list</a>.
 2. Compact "no-versioning" mode which removes all the field headers from the output.
 3. Delta synchronization and [Objects tree comparsion](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Plan.-Objects-tree-comparsion)
 
