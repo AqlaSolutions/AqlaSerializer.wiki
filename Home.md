@@ -4,9 +4,9 @@ It is a fast and portable binary serializer designed to be easily used on your e
 
 It is a free open source project in which you can participiate.
 
-Basically it's a fork of well known [protobuf-net](https://github.com/mgravell/protobuf-net) project. Protobuf-net unfortunately has [issues](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparsion-with-protobuf-net-and-migration) with handling some very common .NET specific features.
+Basically this is a fork of well known <a href="https://github.com/mgravell/protobuf-net">protobuf-net</a> project. Protobuf-net,  as a *data serializer*, has issues with handling some very common .NET specific features. See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparsion-with-protobuf-net-and-migration">comparsion page</a>.
 
-AqlaSerializer main goal is to support all common .NET features for *object* (not just data) serialization.
+AqlaSerializer is an *object* serializer, it's primary goal is to support important .NET features like nested collections, references, etc and it still supports Google Protocol Buffers in compatibility mode.
 
 The usage is very simple; at the most basic level, simply read from a stream or write to a stream:
 
