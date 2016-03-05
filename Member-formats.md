@@ -74,7 +74,7 @@ When a mode is not specified it's determined automatically:
 
 Types mapped with `[ProtoContract]` attributes have special rules applied:
 <table>
-<tr><th>AsReferenceDefault</th><th>Type</th><th>Default mode</th>
+<tr><th>AsReferenceDefault</th><th>Type</th><th>Mode</th>
 <tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false or not specified</td><td>class</td><td>MinimalEnhancement</td>
 <tr><td>false or not specified</td><td>nullable struct/enum</td><td>MinimalEnhancement</td>
@@ -84,7 +84,7 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 
 Members mapped with `[ProtoMember]` attributes have special rules applied:
 <table>
-<tr><th>AsReference</th><th>Type</th><th>Default mode</th>
+<tr><th>AsReference</th><th>Type</th><th>Final mode</th>
 <tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false</td><td>any</td><td>From the table above</td>
 <tr><td>not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
