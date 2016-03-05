@@ -76,9 +76,9 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 <table>
 <tr><th>AsReferenceDefault</th><th>Type</th><th>Mode</th>
 <tr><td>true</td><td>any</td><td>Reference</td>
-<tr><td>false or not specified</td><td>class</td><td>MinimalEnhancement</td>
-<tr><td>false or not specified</td><td>nullable struct/enum</td><td>MinimalEnhancement</td>
-<tr><td>false or not specified</td><td>struct/enum</td><td>Compact</td>
+<tr><td>false / not specified</td><td>class</td><td>MinimalEnhancement</td>
+<tr><td>false / not specified</td><td>nullable struct/enum</td><td>MinimalEnhancement</td>
+<tr><td>false / not specified</td><td>struct/enum</td><td>Compact</td>
 </table>
 
 
