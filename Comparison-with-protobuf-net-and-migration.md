@@ -7,8 +7,8 @@ For Aqla and third party attributes reference tracking and null support are enab
 
 ## Collections
 * Nested collections are supported.
-* Always packed for better output size.
 * Empty array is not the same as null and vice versa.
+* Always packed for better output size.
 * Possible versioning between arrays and lists.
 * For collections subtype information is written.
 * Settings can be specified separately per collection member and nested value.
