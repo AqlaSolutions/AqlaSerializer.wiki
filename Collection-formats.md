@@ -7,9 +7,12 @@ All of them are incompatible between each other (except that changing from Proto
 
 The default format is `Enhanced` but in compatibility mode it's replaced with `Protobuf`.
 
-For members mapped with protobuf-net attributes when `IsPacked = true` the format is set to `Protobuf`, otherwise default.
-
-## Features
+## Enhanced format features
+* Nested collections support.
+* Empty arrays are not treated the same as null and vice versa.
+* Collection subtype information is preserved.
+* Always packed for better output size, also applied to non-primitive types.
+* Supported referencing an array from inside itself.
 
 #### Format specifying
 
@@ -86,7 +89,7 @@ Or using code mapping:
 For members mapped with protobuf-net attributes:
 
 <table>
-<tr><th>IsPacked</th><th>Compatibility mode</th><th>Format</th>
+<tr><th>IsPacked</th><th>Proto compatibility mode</th><th>Format</th>
 <tr><td>false / not specified</td><td>false</td><td>Inherited from a type of value / default</td>
 <tr><td>false / not specified</td><td>true</td><td>ProtobufNotPacked</td>
 <tr><td>true</td><td>false</td><td>Protobuf</td>
