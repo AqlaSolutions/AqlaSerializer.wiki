@@ -3,7 +3,7 @@ There are 3 collection formats:
 * Protobuf - Protocol Buffers format when all primitive types are packed (can read ProtobufNotPacked).
 * ProtobufNotPacked - old Protocol Buffers format without packing support.
 
-All of them are incompatible between each other (an exception is that supported changing ProtobufNotPacked to Protobuf).
+All of them are incompatible between each other (an exception is that changing ProtobufNotPacked to Protobuf is possible).
 
 ## Features
 
