@@ -65,14 +65,7 @@ When a mode is not specified it's determined automatically:
 
 #### Legacy attributes
 
-`[ProtoContract]` and `[ProtoMember]` attribues have special rules applied.
-
-* Types mapped using `[ProtoContract]` attribute have `DefaultFormat` et to `MinimalEnhancement` or `Compact` automatically unless `AsReferenceDefault` was explicitly set to `true`.
-* Members mapped using `[ProtoMember]` attribute with `DynamicType` set to `true` have `Format` set to `MinimalEnhancement` or `Compact` automatically unless `AsReference` was explicitly set to `true`.
-* Members of primitive types (string, Uri) mapped using `[ProtoMember]` attribute have `Format` set to `MinimalEnhancement` or `Compact` automatically unless `AsReference` was explicitly set to `true`.
-
-
-Default for types:
+Types mapped with `[ProtoContract]` attributes have special rules applied:
 <table>
 <tr><th>AsReferenceDefault</th><th>Type</th><th>Default mode</th>
 <tr><td>true</td><td>any</td><td>Reference</td>
@@ -82,13 +75,13 @@ Default for types:
 </table>
 
 
-Default for members:
+Members mapped with `[ProtoMember]` attributes have special rules applied:
 <table>
 <tr><th>AsReference</th><th>Type</th><th>Default mode</th>
-<tr><td>Not specified</td><td>any</td><td>From type settings</td>
+<tr><td>Not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
 <tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false</td><td>nullable struct</td><td>MinimalEnhancement</td>
 <tr><td>false</td><td>struct</td><td>Compact</td>
 </table>
 
- 
+\* If such type have no `DefaultFormat` specified a default type format from the previous table will be used.
