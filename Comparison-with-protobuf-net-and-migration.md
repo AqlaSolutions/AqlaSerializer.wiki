@@ -1,15 +1,17 @@
 In short, protobuf-net serializes <b>data</b> but AqlaSerializer is intended to serialize <b>objects</b>. What the difference? Data serializers don't care much about language runtime specifics like references, inheritance, etc. In contrast, an object serializer should take such things into account.
 
-##  Reference tracking
-It was absolutely broken in protobuf-net. Are you tired of endless ProtoExceptions like "Internal error; a key mismatch occurred"? Think AqlaSerializer is a solution. 
+## Reference tracking
+Are you tired of endless ProtoExceptions like `Internal error; a key mismatch occurred`? Think AqlaSerializer is a solution. 
 
-Note that there are still a few minor issues and it's hard to deal with references to immutable types from inside them. However things are much better when compared to protobuf-net.
+For Aqla and third party attributes reference tracking and null support are enabled by default where appropriate.
 
-For Aqla and third party attributes `AsReference` option is used by default.
-
-Also null support is automatically used where possible.
-
-Null arrays (lists) are not treated as empty anymore.
+## Collections
+* Nested collections are supported.
+* Always packed for better output size.
+* Empty array is not the same as null and vice versa.
+* Possible versioning between arrays and lists.
+* For collections subtype information is written.
+* Settings can be specified separately per collection member and nested value.
 
 ## Attributes
 To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll.
@@ -38,7 +40,7 @@ And there are more `ImplicitFields` options are available now.
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
 
 ## Compatibility
-Be aware that you can't directly serialize objects with protobuf-net and than deserialize them with AqlaSerializer and opposite even in "Protocol Buffers compatibility mode" which will be available in V2: the generated proto definition will be different. So you should take AqlaSerializer's version and generate classes on protobuf-net side.
+Be aware that you can't directly serialize objects with protobuf-net and than deserialize them with AqlaSerializer and opposite unless you use a compatibility mode.
 
 See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility">Protocol Buffers support page</a>.
 
