@@ -71,7 +71,7 @@ You may imagine the serializer internally transforming each derived type into a 
         public bool IsNewCustomer { get; set; }
     }
 
-Therefore your subtype tags should not intersect with a current type field tags.
+Therefore subtype tags specified in `[SerializableDerivedType]` should not intersect with a current type field tags.
 
 It's important to have derived types registered with field numbers because this way each hierarchy has independent subtype tags so you may register different hierarchies in any order. Instead of writing a concrete type index of a type in `Model.Types[]` the serializer writes a subtype tag which is local for an each base type. Moreover, when a concrete type is not registered in another version the deserializer will still read the most concrete possible type from its hierarchy.
 
