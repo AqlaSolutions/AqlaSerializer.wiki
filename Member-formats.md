@@ -81,7 +81,7 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 Members mapped with `[ProtoMember]` attributes have special rules applied:
 <table>
 <tr><th>AsReference</th><th>Type</th><th>Default mode</th>
-<tr><td>Not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
+<tr><td>not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
 <tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false</td><td>nullable struct</td><td>MinimalEnhancement</td>
 <tr><td>false</td><td>struct</td><td>Compact</td>
