@@ -36,7 +36,7 @@ Or using code mapping:
     RuntimeTypeModel model = TypeModel.Create();
     model.Add(typeof(PersonList), true).CollectionFormat = CollectionFormat.Protobuf;
 
-##### The specified mode may be overridden with a member attribute:
+##### The specified collection format may be overridden with a member attribute:
 
     [SerializableType]
     class Foo
@@ -66,7 +66,7 @@ Or using code mapping:
         .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
              /* nested level: */ 1);
 
-##### You may even specify different formats for member and nested level:
+##### You may even specify different collection formats for member and nested level:
 
     [SerializableType]
     class Foo
