@@ -84,10 +84,10 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 
 Members mapped with `[ProtoMember]` attributes have special rules applied:
 <table>
-<tr><th>AsReference</th><th>Type</th><th>Final mode</th>
-<tr><td>true</td><td>any</td><td>Reference</td>
-<tr><td>false</td><td>any</td><td>From the table above</td>
-<tr><td>not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
+<tr><th>AsReference</th><th>Final mode</th>
+<tr><td>true</td><td>Reference</td>
+<tr><td>false</td><td>From the table above</td>
+<tr><td>not specified</td><td>From type settings or (if not specified) from the table above</td>
 </table>
 
 For collection members mapped with `[ProtoMember]` item settings are usually copied from the member itself on a stage *before* inherited type settings are applied.
