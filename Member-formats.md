@@ -86,3 +86,5 @@ Members mapped with `[ProtoMember]` attributes have special rules applied:
 <tr><td>false</td><td>nullable struct</td><td>MinimalEnhancement</td>
 <tr><td>false</td><td>struct</td><td>Compact</td>
 </table>
+
+For collection members mapped with `[ProtoMember]` item settings are usually copied from the member itself.
