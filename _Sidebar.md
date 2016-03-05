@@ -6,6 +6,8 @@
 
 [**Member formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats)
 
+[**Collection formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collection-formats)
+
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
 [**Batch types registration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Batch-types-registration)
