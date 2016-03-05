@@ -5,7 +5,7 @@ Often it's required to be able to serialize objects in one version of an applica
 AqlaSerializer doesn't store field names but instead it uses integer numbers to identify each field ("field number" or "tag"). E.g. you may rename a field or shift to property but as long as it has the same tag the binary output will not change.
 
 * A tag must be a non-zero positive integer value.
-* Tags must be unique within a single type but the same numbers can be re-used in sub-types.
+* Tags must be unique within a single type but the same numbers can be reused in subtypes.
 * Lower tag values take less space.
 
 You may specify a tag on each field using attribute mapping. In this example `Value` is written using tag 5:
