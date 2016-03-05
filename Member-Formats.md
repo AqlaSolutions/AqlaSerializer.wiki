@@ -91,3 +91,26 @@ Members mapped with `[ProtoMember]` attributes (and "partial") have special rule
 </table>
 
 For collection members item settings are usually copied from `[ProtoMember]` attribute (in a state before applying inherited type settings).
+
+#### LateReference mode
+
+If you receive `Recursion depth exceeded safe limit` exception LateReference mode may help you.
+
+This mode changes reference tracking behavior to not use deep traversal ("to not go inside member recursively") but it has to write additional data and therefore it's slower. Use it only on concrete members which should not be traversed recursively like linked list nodes.
+
+An example:
+
+        [SerializableType]
+        public class Node
+        {
+            [SerializableMember(1, ValueFormat.LateReference)]
+            public Node Next { get; set; }
+
+            [SerializableMember(2, ValueFormat.LateReference)]
+            public Node Prev { get; set; }
+            
+            [SerializableMember(3)]
+            public int Value { get; set; }
+        }
+
+In this mode you can't override any type settings like `CollectionFormat` or specify any member-specific settings like `WriteAsDynamicType`. The same rule is applied to nested levels (collection items).
