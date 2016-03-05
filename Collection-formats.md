@@ -1,9 +1,13 @@
 There are 3 collection formats:
-* Enhanced (default) - own format incompatible with Protocol Buffers.
+* Enhanced - own format incompatible with Protocol Buffers.
 * Protobuf - Protocol Buffers format when all primitive types are packed (can read ProtobufNotPacked).
 * ProtobufNotPacked - old Protocol Buffers format without packing support.
 
-All of them are incompatible between each other (an exception is that changing ProtobufNotPacked to Protobuf is possible).
+All of them are incompatible between each other (except that changing from ProtobufNotPacked to Protobuf is possible).
+
+The default format is `Enhanced` but in compatibility mode it's replaced with `Protobuf`.
+
+For members mapped with protobuf-net attributes when `IsPacked = true` the format is set to `Protobuf`, otherwise default.
 
 ## Features
 
@@ -56,7 +60,7 @@ Or using code mapping:
 Or using code mapping:
 
     model.Add(typeof(Foo), true)[5]
-        .SetSettings(x => x.V.Collection.Format = CollectionFormat = CollectionFormat.Enhanced,
+        .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
              /* nested level: */ 1);
 
 ##### You may even specify different formats for member and nested level:
@@ -77,3 +81,14 @@ Or using code mapping:
         .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
              /* nested level: */ 1);
 
+
+### Legacy members
+For members mapped with protobuf-net attributes:
+
+<table>
+<tr><th>IsPacked</th><th>Compatibility mode</th><th>Format</th>
+<tr><td>false / not specified</td><td>false</td><td>Inherited from a type of value / default</td>
+<tr><td>false / not specified</td><td>true</td><td>ProtobufNotPacked</td>
+<tr><td>true</td><td>false</td><td>Protobuf</td>
+<tr><td>true</td><td>true</td><td>Protobuf</td>
+</table>
