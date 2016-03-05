@@ -35,7 +35,7 @@ Or using code mapping:
     class Foo
     {
          [SerializableMember(5, CollectionFormat = CollectionFormat.Enhanced)]
-         public PersonList Persons {get; set; }
+         public PersonList Persons { get; set; }
     }
 
 Or using code mapping:
@@ -50,7 +50,7 @@ Or using code mapping:
     {
          [SerializableMember(5)]
          [SerializableMemberNested(/* nested level: */ 1, CollectionFormat = CollectionFormat.Enhanced)]
-         public List<PersonList> ListOfListOfPersons {get; set; }
+         public List<PersonList> ListOfListOfPersons { get; set; }
     }
 
 Or using code mapping:
@@ -59,4 +59,20 @@ Or using code mapping:
         .SetSettings(x => x.V.Collection.Format = CollectionFormat = CollectionFormat.Enhanced,
              /* nested level: */ 1);
 
+##### You may even specify different formats for member and nested level:
+
+    [SerializableType]
+    class Foo
+    {
+         [SerializableMember(5, CollectionFormat = CollectionFormat.ProtobufNotPacked)] // List<PersonList>
+         [SerializableMemberNested(/* nested level: */ 1, CollectionFormat = CollectionFormat.Enhanced)] // PersonList
+         public List<PersonList> ListOfListOfPersons { get; set; }
+    }
+
+Or using code mapping:
+
+    model.Add(typeof(Foo), true)[5].SetSettings(x => x.V.Collection.Format = CollectionFormat.ProtobufNotPacked);
+    model.Add(typeof(Foo), true)[5]
+        .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
+             /* nested level: */ 1);
 
