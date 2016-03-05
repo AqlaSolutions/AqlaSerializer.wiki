@@ -1,4 +1,4 @@
-There are 3 collection formats:
+Available formats:
 * Enhanced - own format incompatible with Protocol Buffers.
 * Protobuf - Protocol Buffers format when all primitive types are packed.
 * ProtobufNotPacked - old Protocol Buffers format without packing support.
