@@ -4,7 +4,7 @@ To be able to use AqlaSerializer features you need to import its main namespace:
 
 ### Hello World
 
-The simplest way to get started is simply to write your data; for an example (I'll use C# for most examples):
+The simplest way to get started is simply to write your data; for an example you have (I'll use C# for most examples):
 
     class Person 
     {
@@ -19,7 +19,7 @@ The simplest way to get started is simply to write your data; for an example (I'
         public string Line2 { get; set; }
     }
 
-That is a good start, but by itself is not enough. It is necessary to show that we intend this type to be serialized (i.e. that it is a data contract):
+It is necessary to show that we intend this type to be serialized (i.e. that it is a data contract):
 
     [SerializableType]
     class Person
@@ -83,12 +83,13 @@ Everything that can be done with attributes can also be configured at runtime vi
 
 ### Support
 
-If you have questions it's recommended to ask them on [StackOverflow](http://stackoverflow.com) and mention "protobuf-net" tag so people who does not know about AqlaSerializer yet can still help you with their knowledge of protobuf-net. If some feature is supported in protobuf-net then it's highly possible that it's supported in AqlaSerializer too so if you can't find some information just google the same but with "protobuf-net" keyword.
+Please submit your questions or issues in the corresponding [section](https://github.com/AqlaSolutions/AqlaSerializer/issues) but first check whether your question can be answered by adding "protobuf-net" to your google query.
 
-Oh, and there is some documentation in the xmldoc comments which are shown within IntelliSense tips.
+There are tons of information in xmldoc comments which are shown within IntelliSense tips.
 
-See also samples and test projects in the source code.
+You can analyze generated serializers with `RuntimeTypeModel.GetDebugSchema` method.
 
-You can post found isses in the corresponding [section](https://github.com/AqlaSolutions/AqlaSerializer/issues).
+Also see examples and test projects in the source code.
+
 ***
 Some examples are taken from the [protobuf-net wiki](https://code.google.com/p/protobuf-net/wiki/GettingStarted)
