@@ -20,7 +20,7 @@ There are two possible formats:
     class Foo
     {
          [SerializableMember(1)]
-         public Person PersonData {get; set; }
+         public Person PersonData { get; set; }
     }
 
 Or using code mapping:
@@ -34,7 +34,7 @@ Or using code mapping:
     class Foo
     {
          [SerializableMember(5, ValueFormat.Reference)]
-         public Person PersonData {get; set; }
+         public Person PersonData { get; set; }
     }
 
 Or using code mapping:
@@ -49,7 +49,7 @@ Or using code mapping:
     {
          [SerializableMember(5)] // List<Person>
          [SerializableMemberNested(/* nested level: */ 1, ValueFormat.Reference)] // Person
-         public List<Person> PersonData {get; set; }
+         public List<Person> PersonData { get; set; }
     }
 
 Or using code mapping:
