@@ -1,1 +1,1 @@
-<div align=center><a href="https://github.com/AqlaSolutions/AqlaSerializer/issues/new">Ask your question</a></div>
+<div align=center><a href="https://github.com/AqlaSolutions/AqlaSerializer/issues/new">Ask a question</a></div>
