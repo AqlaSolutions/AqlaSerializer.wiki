@@ -21,7 +21,7 @@ All of them are incompatible between each other (an exception is that changing P
     class Foo
     {
          [SerializableMember(1)]
-         public PersonList Persons {get; set; }
+         public PersonList Persons { get; set; }
     }
 
 Or using code mapping:
