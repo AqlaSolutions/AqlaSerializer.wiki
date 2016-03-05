@@ -7,7 +7,7 @@ All of them are incompatible between each other (except that changing from Proto
 
 The default format is `Enhanced` but in compatibility mode it's replaced with `Protobuf`.
 
-## Enhanced format features
+### Enhanced format features
 * Nested collections support.
 * Empty arrays are not treated the same as null and vice versa.
 * Collection subtype information is preserved.
