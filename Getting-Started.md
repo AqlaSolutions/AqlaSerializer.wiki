@@ -36,18 +36,6 @@ It is necessary to show that we intend this type to be serialized (i.e. that it 
         public string Line2 {get; set;}
     }
 
-By default all public properties are considered to be serializable. But you can exclude some:
-
-    [SerializableType]
-    class Address
-    {
-        public string Line1 {get; set;}
-        public string Line2 {get; set;}
-        [NonSerializableMember]
-        public string Temp {get; set;}
-    }
-
-
 ### Serializing Data
 
 Since AqlaSerializer uses binary format, it is based heavily around the Stream class; this makes it possible to use with a wide variety of implementations simply. For an example, to write to a file:
@@ -73,6 +61,20 @@ We also need to get our data back!
     }
 
 This reads the data back from "person.bin". Note we need to tell it the type this time (the &lt;Person&gt;), but otherwise the code is very similar. 
+
+### Ignoring properties
+
+By default all public properties are considered to be serializable. But you can exclude any:
+
+    [SerializableType]
+    class Address
+    {
+        public string Line1 {get; set;}
+        public string Line2 {get; set;}
+        
+        [NonSerializableMember]
+        public string Temp {get; set;}
+    }
 
 ### Initialization
 AqlaSerializer automatically adds types to its "registry" at a time of the first occurence. But some features (like automatic inheritance handling) require you to add all the involved types before they are going to be used in the serialization process. If something does not work, the first thing you should do is ensuring that you have a proper initialization in your code. You can setup automatic registration for types in your current assembly:
