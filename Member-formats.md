@@ -65,6 +65,8 @@ When a mode is not specified it's determined automatically:
 
 #### Legacy attributes
 
+`[ProtoContract]` and `[ProtoMember]` attribues have special rules applied.
+
 * Types mapped using `[ProtoContract]` attribute have `DefaultFormat` et to `MinimalEnhancement` or `Compact` automatically unless `AsReferenceDefault` was explicitly set to `true`.
 * Members mapped using `[ProtoMember]` attribute with `DynamicType` set to `true` have `Format` set to `MinimalEnhancement` or `Compact` automatically unless `AsReference` was explicitly set to `true`.
 * Members of primitive types (string, Uri) mapped using `[ProtoMember]` attribute have `Format` set to `MinimalEnhancement` or `Compact` automatically unless `AsReference` was explicitly set to `true`.
@@ -72,8 +74,8 @@ When a mode is not specified it's determined automatically:
 
 Default for types:
 <table>
-<tr><th>AsReferenceDefault</th><th>Type</th><<th>Default mode</th>
-<tr><td>true</td><td>Any</td><td>Reference</td>
+<tr><th>AsReferenceDefault</th><th>Type</th><th>Default mode</th>
+<tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false or not specified</td><td>class</td><td>MinimalEnhancement</td>
 <tr><td>false or not specified</td><td>nullable struct</td><td>MinimalEnhancement</td>
 <tr><td>false or not specified</td><td>struct</td><td>Compact</td>
@@ -82,17 +84,11 @@ Default for types:
 
 Default for members:
 <table>
-<tr><th>Reference</th><th>Type</th><th>Default mode</th>
-<tr><td>Not specified</td><td>Any</td><td>From type settings</td>
-<tr><td>true</td><td>Any</td><td>Reference</td>
+<tr><th>AsReference</th><th>Type</th><th>Default mode</th>
+<tr><td>Not specified</td><td>any</td><td>From type settings</td>
+<tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false</td><td>nullable struct</td><td>MinimalEnhancement</td>
 <tr><td>false</td><td>struct</td><td>Compact</td>
-
-
-<tr><td>Reference = false (explicitly) for struct</td><td>MinimalEnhancement</td>
-<tr><td>DynamicType = true, Reference</td><td>Reference</td>
-<tr><td>class</td><td>MinimalEnhancement</td>
-<tr><td>nullable struct</td><td>MinimalEnhancement</td>
-<tr><td>struct</td><td>Compact</td>
 </table>
 
+ 
