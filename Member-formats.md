@@ -73,18 +73,17 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 <tr><th>AsReferenceDefault</th><th>Type</th><th>Default mode</th>
 <tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false or not specified</td><td>class</td><td>MinimalEnhancement</td>
-<tr><td>false or not specified</td><td>nullable struct</td><td>MinimalEnhancement</td>
-<tr><td>false or not specified</td><td>struct</td><td>Compact</td>
+<tr><td>false or not specified</td><td>nullable struct/enum</td><td>MinimalEnhancement</td>
+<tr><td>false or not specified</td><td>struct/enum</td><td>Compact</td>
 </table>
 
 
 Members mapped with `[ProtoMember]` attributes have special rules applied:
 <table>
 <tr><th>AsReference</th><th>Type</th><th>Default mode</th>
-<tr><td>not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
 <tr><td>true</td><td>any</td><td>Reference</td>
-<tr><td>false</td><td>nullable struct</td><td>MinimalEnhancement</td>
-<tr><td>false</td><td>struct</td><td>Compact</td>
+<tr><td>false</td><td>any</td><td>From the table above</td>
+<tr><td>not specified</td><td>any</td><td>From type settings or (if not specified) from the table above</td>
 </table>
 
 For collection members mapped with `[ProtoMember]` item settings are usually copied from the member itself.
