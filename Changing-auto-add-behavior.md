@@ -4,7 +4,7 @@ You can get or set the current `IAutoAddStrategy` with `RuntimeTypeModel.AutoAdd
 
 #### Subtypes
 
-By default subtypes are automatically registered to their base types as with `ProtoInclude` attribute (if they were not registered before). They have automatic fields numbers assigned starting from `AutoRegisteringSubtypesFirstTag`. You may set `DisableAutoRegisteringSubtypes` to disable this behavior.
+By default subtypes are automatically registered to their base types as with `SerializeDerivedType` attribute (if they were not registered before). They have automatic fields numbers assigned starting from `AutoRegisteringSubtypesFirstTag`. You may set `DisableAutoRegisteringSubtypes` to disable this behavior.
 
 #### Serializable attribute
 You can enable `System.Serializable` attribute support by modifying `AcceptableAttributes` property. For this attribute `ImplicitFields.AllFields` mode is used.
