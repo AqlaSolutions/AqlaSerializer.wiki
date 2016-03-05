@@ -79,7 +79,7 @@ If you register types for more than one assembly, ensure that you do this in the
 
 ### Don't Like Attributes?
 
-Everything that can be done with attributes can also be configured at runtime via RuntimeTypeModel. The Serializer.X methods are basically just shortcuts to RuntimeTypeModel.Default.X, so to manipulate the behaviour of Serializer.X, you must configure RuntimeTypeModel.Default. 
+Everything that can be done with attributes can also be configured at runtime via `RuntimeTypeModel`. The Serializer.X methods are basically just shortcuts to `RuntimeTypeModel.Default.X`, so to manipulate the behavior of `Serializer.X`, you must configure `RuntimeTypeModel.Default`. 
 
 ### Support
 
