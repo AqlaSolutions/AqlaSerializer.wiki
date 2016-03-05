@@ -6,7 +6,7 @@ You can get or set the current `IAutoAddStrategy` with `RuntimeTypeModel.AutoAdd
 
 One of important settings is `AutoAddStrategy.ImplicitFallbackMode` property which allows you to setup `ImplicitFields` behavior for not recognized types.
 
-The auto-adding behavior can be extended. To alter attributes mapping or add a support for new attributes you can set properties `AutoAddStrategy.TypeMapper` and `AutoAddStrategy.MemberMapper`. Both mappers are also extendable, you can pass your custom handlers to their default implementation constructors. To get default handlers list use `AutoAddStrategy.CreateDefaultTypeMapperHandlers` and `AutoAddStrategy.CreateDefaultMemberMapperHandlers` respectively. Please see the source code to understand how to implement your custom handlers.
+The auto-adding behavior can be extended. To alter attributes mapping or add a support for new attributes you can set properties `AutoAddStrategy.TypeMapper` and `AutoAddStrategy.MemberMapper`. Both mappers are also extendable, you can pass your custom handlers to their default implementation constructors. To get default handlers list use `CreateDefaultTypeMapperHandlers` and `CreateDefaultMemberMapperHandlers` on `AutoAddStrategy` respectively. Please see the source code to understand how to implement your custom handlers.
 
 Also you may implement your own custom `IAutoAddStrategy`; note that it's required to inherit `AutoAddStrategy` so you have an access to required protected methods.
 
