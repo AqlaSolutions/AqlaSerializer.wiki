@@ -8,7 +8,7 @@ One of important settings is `AutoAddStrategy.ImplicitFallbackMode` property whi
 
 The auto-adding behavior can be extended. To alter attributes mapping or add a support for new attributes you can set properties `TypeMapper` and `MemberMapper` on `AutoAddStrategy`.
 
-Both mappers are also extendable, you can pass your custom handlers to their default implementation constructors. To get default handlers list use `CreateDefaultTypeMapperHandlers` and `CreateDefaultMemberMapperHandlers` on `AutoAddStrategy` respectively. Please see the source code to understand how to implement your custom handlers.
+Both mappers are also extendable, you can pass your custom handlers to their default implementation constructors. To get default handlers list use `CreateDefault(Type|Member)MapperHandlers` on `AutoAddStrategy`. Please see the source code to understand how to implement your custom handlers.
 
 Also you may implement your own custom `IAutoAddStrategy`; note that it's required to inherit `AutoAddStrategy` so you have an access to required protected methods.
 
