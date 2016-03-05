@@ -66,7 +66,7 @@ When a mode is not specified it's determined automatically:
 <table>
 <tr><th>Type</th><th>Default mode</th>
 <tr><td>class</td><td>Reference</td>
-<tr><td>nullable struct/enum</td><td>MinimalEnhancement</td>
+<tr><td>nullable?</td><td>MinimalEnhancement</td>
 <tr><td>struct/enum</td><td>Compact</td>
 </table>
 
@@ -77,7 +77,7 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 <tr><th>AsReferenceDefault</th><th>Type</th><th>Mode</th>
 <tr><td>true</td><td>any</td><td>Reference</td>
 <tr><td>false / not specified</td><td>class</td><td>MinimalEnhancement</td>
-<tr><td>false / not specified</td><td>nullable struct/enum</td><td>MinimalEnhancement</td>
+<tr><td>false / not specified</td><td>nullable?</td><td>MinimalEnhancement</td>
 <tr><td>false / not specified</td><td>struct/enum</td><td>Compact</td>
 </table>
 
