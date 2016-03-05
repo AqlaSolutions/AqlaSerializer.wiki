@@ -8,7 +8,7 @@ There are two possible formats:
 
 #### Format specifying
 
-##### You can specify desired mode on a type with an attribute. In this example `Person` will be always serialized with null support:
+##### You can specify desired mode on a type using an attribute. In this example `Person` will be always serialized with null support:
 
     [SerializableType(ValueFormat.MinimalEnhancement)]
     class Person
