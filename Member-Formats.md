@@ -82,7 +82,7 @@ Types mapped with `[ProtoContract]` attributes have special rules applied:
 </table>
 
 
-Members mapped with `[ProtoMember]` attributes have special rules applied:
+Members mapped with `[ProtoMember]` attributes (and "partial") have special rules applied:
 <table>
 <tr><th>AsReference</th><th>Final mode</th>
 <tr><td>true</td><td>Reference</td>
