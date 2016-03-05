@@ -1,8 +1,10 @@
 [**About AqlaSerializer**](https://github.com/AqlaSolutions/AqlaSerializer/wiki)
 
-[**Getting Started**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
+[**Getting started**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
 
 [**Comparison with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparison-with-protobuf-net-and-migration)
+
+[**Member formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats)
 
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
