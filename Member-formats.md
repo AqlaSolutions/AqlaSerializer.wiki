@@ -6,6 +6,8 @@ There are two possible formats:
  * Reference - adds reference tracking, includes MinimalEnhancement.
  * LateReference - indicates that the value should not be traversed recursively, includes Reference.
 
+#### Format specifying
+
 ##### You can specify desired mode on a type with an attribute. In this example `Person` will be always serialized with null support:
 
     [SerializableType(ValueFormat.MinimalEnhancement)]
@@ -56,6 +58,8 @@ Or using code mapping:
         .SetSettings(x => x.V.Format = ValueFormat.Reference,
              /* nested level: */ 1);
 
+
+#### Defaults
 
 When a mode is not specified it's determined automatically:
 
