@@ -14,17 +14,24 @@ For Aqla and third party attributes reference tracking and null support are enab
 * Settings can be specified separately per collection member and nested value.
 
 ## Attributes
-To allow users reference both protobuf-net dll and AqlaSerializer I introduced new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll.
+* You may reference both protobuf-net dll and AqlaSerializer because attributes have different names.
+* AqlaSerializer supports protobuf-net attributes.
+* To control AqlaSerializer features use its new attributes.
+
+To allow users reference both protobuf-net dll and AqlaSerializer it contains new attributes in AqlaSerializer namespace. I want to make the migration as much easy as I can so AqlaSerializer supports all the protobuf-net legacy attributes. You don't need to remove protobuf-net reference and can use both AqlaSerializer and protobuf-net in the same project. Legacy attributes are supported when you reference protobuf-net.dll. Mind that some new features may be enabled only for new Aqla attributes to ensure legacy behavior for protobuf-net members.
+
 
 <table>
-<tr><th>AqlaSerializer.dll</th><th>protobuf-net.dll</th>
-<tr><td>SerializableType</td><td>ProtoContract</td>
-<tr><td>SerializeDerivedType</td><td>ProtoInclude</td>
-<tr><td>(Partial)SerializableMember</td><td>Proto(Partial)Member</td>
-<tr><td>(Partial)NonSerializableMember</td><td>Proto(Partial)Ignore</td>
-<tr><td>(Before|After)(Des|S)erializationCallback</td><td>Proto(Before|After)(Des|S)erialization</td>
-<tr><td>SurrogateConverter</td><td>ProtoConverter</td>
-<tr><td>BinarySerializationBehavior</td><td>ProtoBehavior</td>
+<tr><th>AqlaSerializer.dll</th><th>protobuf-net.dll</th><th>Purpose</th>
+<tr><td>SerializableType</td><td>ProtoContract</td><td>Marks type and specifies its settings</td>
+<tr><td>SerializeDerivedType</td><td>ProtoInclude</td><td>Specifies derived type field number</td>
+<tr><td>(Partial)SerializableMember</td><td>Proto(Partial)Member</td><td>Marks a member and specifies its settings</td>
+<tr><td>SerializableMemberNested</td><td>-</td><td>Specifies settings for collection item</td>
+<tr><td>(Partial)NonSerializableMember</td><td>Proto(Partial)Ignore</td><td>Excludes a member from serialization</td>
+<tr><td>EnumSerializableValue</td><td>ProtoEnum</td><td>Specifies a field number for an enum value</td>
+<tr><td>(Before|After)(Des|S)erializationCallback</td><td>Proto(Before|After)(Des|S)erialization</td><td>Marks custom callbacks</td>
+<tr><td>SurrogateConverter</td><td>ProtoConverter</td><td>Converter between a value and its surrogate</td>
+<tr><td>BinarySerializationBehavior</td><td>ProtoBehavior</td><td>WCF</td>
 </table>
 
 Attributes behavior is controlled by a current <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior">auto-add behavior</a>.
