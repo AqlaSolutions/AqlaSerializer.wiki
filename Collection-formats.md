@@ -1,6 +1,6 @@
 There are 3 collection formats:
 * Enhanced - own format incompatible with Protocol Buffers.
-* Protobuf - Protocol Buffers format when all primitive types are packed (can read ProtobufNotPacked).
+* Protobuf - Protocol Buffers format when all primitive types are packed.
 * ProtobufNotPacked - old Protocol Buffers format without packing support.
 
 All of them are incompatible between each other (except that changing from ProtobufNotPacked to Protobuf is possible).
