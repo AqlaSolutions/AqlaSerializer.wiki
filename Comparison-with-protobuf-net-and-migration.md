@@ -36,8 +36,8 @@ To allow users reference both protobuf-net dll and AqlaSerializer it contains ne
 
 <table>
 <tr><th>Attribute</th><th>Purpose</th>
-<tr><td>SerializableType</td><td>Marks type and specifies its settings</td>
-<tr><td>SerializeDerivedType</td><td>Specifies derived type field number</td>
+<tr><td>SerializableType</td><td>Marks a type and specifies its settings</td>
+<tr><td>SerializeDerivedType</td><td>Specifies a derived type field number</td>
 <tr><td>(Partial)SerializableMember</td><td>Marks a member and specifies its settings</td>
 <tr><td>SerializableMemberNested</td><td>Specifies settings for collection item</td>
 <tr><td>(Partial)NonSerializableMember</td><td>Excludes a member from serialization</td>
