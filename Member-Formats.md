@@ -66,8 +66,8 @@ When a mode is not specified it's determined automatically:
 <table>
 <tr><th>Type</th><th>Default mode</th>
 <tr><td>class</td><td>Reference</td>
-<tr><td>nullable struct</td><td>MinimalEnhancement</td>
-<tr><td>struct</td><td>Compact</td>
+<tr><td>nullable struct/enum</td><td>MinimalEnhancement</td>
+<tr><td>struct/enum</td><td>Compact</td>
 </table>
 
 #### Legacy attributes
