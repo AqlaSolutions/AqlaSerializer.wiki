@@ -18,12 +18,10 @@ The usage is very simple; at the most basic level, simply read from a stream or 
 	}
 
 
-	// write to a file
 	Serializer.Serialize(outputStream, person);
 	
 	...
 	
-	// read from a file
 	var person = Serializer.Deserialize<Person>(inputStream);
 
 <div align=center><b>See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started">Getting Started</a></b></div>
