@@ -14,7 +14,7 @@ The default format is `Enhanced` but in compatibility mode it's replaced with `P
 * Always packed for better output size, also applied to non-primitive types.
 * Supported referencing an array from inside itself.
 
-#### Format specifying
+### Format specifying
 
 ##### You can specify desired format on a type using an attribute. In this example `Persons` will be serialized using Protobuf collection format:
 
