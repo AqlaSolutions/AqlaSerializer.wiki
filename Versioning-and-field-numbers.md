@@ -15,6 +15,8 @@ You may specify a tag on each field using attribute mapping. In this example `Va
 
 If you remove any field or add a new (with new tag) the format will still be compatible between your application versions.
 
+When you don't specify `[SerializableMember]` for a property it gets registered with an incrementing tag automatically starting from `ImplicitFirstTag`. You may change this behavior by specifying `[SerializableType(ImplicitFields =  ..., ImplicitFirstTag = ...)]`.
+
 ### Hierarchy
 
 Each derived types is registered on its base type as an additional field which has a tag the same way like any other field:
