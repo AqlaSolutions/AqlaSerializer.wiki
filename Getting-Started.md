@@ -36,7 +36,17 @@ It is necessary to show that we intend this type to be serialized (i.e. that it 
         public string Line2 {get; set;}
     }
 
-By default all public properties are considered to be serializable.
+By default all public properties are considered to be serializable. But you can exclude some:
+
+    [SerializableType]
+    class Address
+    {
+        public string Line1 {get; set;}
+        public string Line2 {get; set;}
+        [NonSerializableMember]
+        public string Temp {get; set;}
+    }
+
 
 ### Serializing Data
 
