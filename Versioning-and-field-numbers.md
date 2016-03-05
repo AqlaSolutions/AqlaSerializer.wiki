@@ -2,7 +2,7 @@ Often it's required to be able to serialize objects in one version of an applica
 
 ### Fields
 
-AqlaSerializer doesn't store field names but instead it uses integer numbers to identify each field ("field number" or "tag"). E.g. you may rename a field but as long as it has the same tag as before the binary output will not change.
+AqlaSerializer doesn't store field names but instead it uses integer numbers to identify each field ("field number" or "tag"). E.g. you may rename a field or shift to property but as long as it has the same tag as before the binary output will not change.
 
 * A tag must be a non-zero positive integer value.
 * Tags must be unique within a single type but the same numbers can be re-used in sub-types.
@@ -12,6 +12,8 @@ You may specify a tag on each field using attribute mapping. In this example `Va
 
     [SerializableMember(5)]
     public int Value { get; set; }
+
+If you remove any field or add a new (with new tag) the format will still be compatible between your application versions.
 
 ### Hierarchy
 
