@@ -61,7 +61,7 @@ Or using code mapping:
 
 #### Defaults
 
-When a mode is not specified it's determined automatically:
+When a mode is not specified neither on a type nor on a member it's determined automatically:
 
 <table>
 <tr><th>Type</th><th>Default mode</th>
