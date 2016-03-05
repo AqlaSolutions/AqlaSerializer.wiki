@@ -50,7 +50,7 @@ To allow users reference both protobuf-net dll and AqlaSerializer it contains ne
 Attributes behavior is controlled by a current <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior">auto-add behavior</a>.
 
 #### Implicit Fields
-AqlaSerializer new attributes have improved behavior which you need to take into account when migrating: `SerializableType` assumes `ImplicitFields` behavior by default which means all properties of type are considered serializable automatically (even with no explicit `SerializableMember` attribute). You can change this with `SerializableType.ImplicitFields` property.
+AqlaSerializer new attributes have improved behavior which you need to take into account when migrating: `SerializableType` assumes `ImplicitFields` behavior by default which means all properties of type are considered serializable automatically (even with no explicit `SerializableMember` attribute). You can change this with `[SerializableType(ImplicitFields = ...)]`.
 
 The legacy attributes are not affected by this.
 
