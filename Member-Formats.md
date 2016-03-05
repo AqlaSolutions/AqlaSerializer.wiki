@@ -113,4 +113,4 @@ An example:
             public int Value { get; set; }
         }
 
-In this mode you can't override any type settings like `CollectionFormat` or specify any member-specific settings like `WriteAsDynamicType`. The same rule is applied to nested levels (collection items).
+In this mode you can't override any type settings like `CollectionFormat` or specify any member-specific settings like `WriteAsDynamicType`. The same rule is applied to nested levels (collection items). LateReference value is always written using type settings only without any customization.
