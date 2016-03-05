@@ -3,7 +3,7 @@ Available formats:
 * Protobuf - Protocol Buffers format when all primitive types are packed.
 * ProtobufNotPacked - old Protocol Buffers format without packing support.
 
-All of them are incompatible between each other (except that changing from ProtobufNotPacked to Protobuf is possible).
+All of them are incompatible between each other (except that changing from `ProtobufNotPacked` to `Protobuf` is possible).
 
 The default format is `Enhanced` but in compatibility mode it's replaced with `Protobuf`.
 
