@@ -34,14 +34,14 @@ Or using code mapping:
     [SerializableType]
     class Foo
     {
-         [SerializableMember(5, CollectionFormat = CollectionFormat.Protobuf)]
+         [SerializableMember(5, CollectionFormat = CollectionFormat.Enhanced)]
          public PersonList Persons {get; set; }
     }
 
 Or using code mapping:
 
     model.Add(typeof(Foo), true)[5]
-        .SetSettings(x => x.V.Collection.Format = CollectionFormat.Protobuf);
+        .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced);
 
 ##### For collection members it may be overridden like this:
 
@@ -49,14 +49,14 @@ Or using code mapping:
     class Foo
     {
          [SerializableMember(5)]
-         [SerializableMemberNested(/* nested level: */ 1, CollectionFormat = CollectionFormat.Protobuf)]
+         [SerializableMemberNested(/* nested level: */ 1, CollectionFormat = CollectionFormat.Enhanced)]
          public List<PersonList> ListOfListOfPersons {get; set; }
     }
 
 Or using code mapping:
 
     model.Add(typeof(Foo), true)[5]
-        .SetSettings(x => x.V.Collection.Format = CollectionFormat = CollectionFormat.Protobuf,
+        .SetSettings(x => x.V.Collection.Format = CollectionFormat = CollectionFormat.Enhanced,
              /* nested level: */ 1);
 
 
