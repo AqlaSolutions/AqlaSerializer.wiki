@@ -9,7 +9,7 @@ All of them are incompatible between each other (an exception is that changing P
 
 #### Format specifying
 
-##### You can specify desired format on a type using an attribute. In this example `Persons` will be always serialized using Protobuf collection format:
+##### You can specify desired format on a type using an attribute. In this example `Persons` will be serialized using Protobuf collection format:
 
     [SerializableType(CollectionFormat = CollectionFormat.Protobuf)]
     class PersonList : List<string>
