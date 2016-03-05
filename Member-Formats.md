@@ -90,4 +90,4 @@ Members mapped with `[ProtoMember]` attributes have special rules applied:
 <tr><td>not specified</td><td>From type settings or (if not specified) from the table above</td>
 </table>
 
-For collection members mapped with `[ProtoMember]` item settings are usually copied from the member itself on a stage *before* inherited type settings are applied.
+For collection members item settings are usually copied from an original `[ProtoMember]` attribute and then standard rules for legacy members are applied.
