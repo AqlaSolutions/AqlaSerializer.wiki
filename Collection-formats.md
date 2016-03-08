@@ -9,7 +9,7 @@ The default format is `Enhanced` but in compatibility mode it's replaced with `P
 
 ### Enhanced format features
 * Nested collections support.
-* Multidimensional arrays support.
+* Multidimensional arrays support (in addition to single-dimensional).
 * Empty arrays are not treated the same as null and vice versa.
 * Collection subtype information is preserved.
 * Always packed for better output size, also applied to non-primitive types.
