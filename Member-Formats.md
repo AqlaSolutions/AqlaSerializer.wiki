@@ -90,7 +90,7 @@ Members mapped with `[ProtoMember]` attributes (and "partial") have special rule
 <tr><td>not specified</td><td>From inherited type settings or (if not specified) from the table above</td>
 </table>
 
-For collection members item settings are usually copied from `[ProtoMember]` attribute (in a state before applying inherited type settings).
+For collection members item **specified** settings are usually copied from `[ProtoMember]` attribute (in a state before applying inherited type settings).
 
 #### LateReference mode
 
