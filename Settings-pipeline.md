@@ -18,6 +18,8 @@ Or from a code:
 
 For generics concrete types (not definitions) should be registered.
 
+`Foo` and `Foo?` are different types.
+
 #### 2. Type override
 
 Provides an override which will be applied on all model types:
