@@ -67,7 +67,7 @@ has levels:
 
 Each level separately uses the same pipeline as described above. 
 
-E.g. level 2 will use settings of type `Bar` overridden by specified level settings on the member `Bars`:
+E.g. level 2 will use settings for type `Bar` overridden by specified level settings on the member `Bars`:
 
     [SerializableMember(5)]
     [SerializableMemberNested(2, ValueFormat.Compact)] // serialize Bar as compact
