@@ -33,7 +33,7 @@ The default format is `Enhanced` but in compatibility mode it's replaced with `P
 
 ### Auxiliary mode
 
-For <i>not nested</i> collections without a contract attribute (SerializableType, DataContract, etc) the Auxiliary mode is used unless a collection type is explicitly registered with `model.Add`. You can disable this behavior by specifying `model.AlwaysUseTypeRegistrationForCollections = true`.
+For <i>not nested root</i> collections without a contract attribute (SerializableType, DataContract, etc) the Auxiliary mode is used unless a collection type is explicitly registered with `model.Add` or by using serializable member of such collection type. You can disable this behavior by specifying `model.AlwaysUseTypeRegistrationForCollections = true`.
 
 The purpose of this mode is to allow serialization for unknown collection types when an item type is registered. It may be useful for precompiled models where adding a new collection type is not possible.
 
