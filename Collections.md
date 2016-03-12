@@ -14,14 +14,6 @@ Or the same using code mapping:
     model.Add(typeof(NotACollection), true).IgnoreListHandling = true;
 
 
-### Auxiliary mode
-
-For <i>not</i> nested collections without a contract attribute (SerializableType, DataContract, etc) the Auxiliary mode is used unless a collection type is explicitly registered with `model.Add`. You can disable this behavior by specifying `model.AlwaysUseTypeRegistrationForCollections = true`.
-
-The purpose of this mode is to allow serialization for unknown collection types when an item type is registered. It may be useful for precompiled models where adding a new collection type is not possible.
-
-Auxiliary mode always uses `GoogleNotPacked` format.
-
 ### Available formats
 * Enhanced - own format incompatible with Protocol Buffers.
 * Protobuf - Protocol Buffers format when all primitive types are packed.
@@ -38,6 +30,14 @@ The default format is `Enhanced` but in compatibility mode it's replaced with `P
 * Collection subtype information is preserved.
 * Always packed for better output size, also applied to non-primitive types.
 * Supported referencing an array from inside itself.
+
+### Auxiliary mode
+
+For <i>not</i> nested collections without a contract attribute (SerializableType, DataContract, etc) the Auxiliary mode is used unless a collection type is explicitly registered with `model.Add`. You can disable this behavior by specifying `model.AlwaysUseTypeRegistrationForCollections = true`.
+
+The purpose of this mode is to allow serialization for unknown collection types when an item type is registered. It may be useful for precompiled models where adding a new collection type is not possible.
+
+Auxiliary mode always uses `GoogleNotPacked` format.
 
 ### Format specifying
 
