@@ -87,10 +87,9 @@ When you pass an instance as a root object
 
     model.Serialize(ms, new Bar());
 
-it will use settings specified for type.
+it will use settings specified for type with `[SerializableType]` or `MetaType`.
 
-
-#### Collections for root type
+#### Root type as a collection
 
 You may want to serialize a collection as a root object like
 
