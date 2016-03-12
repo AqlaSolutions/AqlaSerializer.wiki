@@ -2,7 +2,7 @@
 
 Each member settings are determined from multiple layers and each of them overrides values specified in previous layers. Some layers can only be specified from code by using `RuntimeTypeModel`. In examples I will use the `Format` setting which is described in details <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats">here</a>.
 
-#### Declared type
+#### 1. Declared type
 
 Can be specified with attribute:
 
@@ -18,7 +18,7 @@ Or from a code:
     var tm = model.Add(typeof(Foo), true); // may already exist, it's ok
     tm.DefaultFormat = ValueFormat.Reference;
 
-#### Type override
+#### 2. Type override
 
 Provides an override which will be applied on all model types:
 
@@ -28,7 +28,7 @@ Provides an override which will be applied on all model types:
 
 Overrides are invoked before finalizing type settings which happens when a type is first used for building a member serializer or root serializer is being built.
 
-#### Member itself
+#### 3. Member itself
 
 Can be specified with attribute:
 
@@ -42,7 +42,7 @@ Or from a code:
     tm[5].SetSettings(x => x.V.Format = ValueFormat);
 
 
-#### Member override
+#### 4. Member override
 
 Provides an override which will be applied on all model type members:
 
@@ -69,7 +69,7 @@ has levels:
 
 Each level separately uses the same pipeline as described above. 
 
-E.g. level 2 will use settings of type `Bar` overridden by specified settings on the member:
+E.g. level 2 will use settings of type `Bar` overridden by specified level settings on the member `Bars`:
 
     [SerializableMember(5)]
     [SerializableMemberNested(2, ValueFormat.Compact)] // serialize Bar as compact
@@ -81,15 +81,15 @@ Each level can be specified from a code:
 
     tm[5].SetSettings(x => x.V.Format = ValueFormat, /* nested level: */ 2);
 
-If you omit `level` argument the level 0 settings will be set.
+If you omit `level` argument `0` will be used the same way as with `[SerializableMember]`.
 
-##### Nested levels for root type
+#### Nested levels for root type
 
-If you want to serialize collection as a root object like
+You may want to serialize collection as a root object like
 
-    model.Serialize(ms, new List<Bar>());
+    model.Serialize(ms, new List<Bar>[0]);
 
-for nested level 1 settings specified for `Bar` type will be used. If you want to override them for `List<Bar>` case you can do it from code like:
+for nested level 2 settings specified on the `Bar` type will be used. If you want to override them for `List<Bar>` case you can do it from a code like:
 
-    model.Add(typeof(List<Bar>), true)
-            .SetNestedSettingsWhenRoot(x => x.V.Format = ValueFormat.Compact, 1);
+    model.Add(typeof(List<Bar>[]), true)
+            .SetNestedSettingsWhenRoot(x => x.V.Format = ValueFormat.Compact, 2);
