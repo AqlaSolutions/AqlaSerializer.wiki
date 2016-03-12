@@ -73,7 +73,7 @@ E.g. level 2 will use settings for type `Bar` overridden by specified level sett
     [SerializableMemberNested(2, ValueFormat.Compact)] // serialize Bar as compact
     public List<Bar>[] Bars { get; set; }
 
-Settings specified on `[SerializableMember]` will apply to nested level 0.
+Settings specified on `[SerializableMember]` will apply to level 0.
 
 Each level can be specified from a code:
 
