@@ -81,9 +81,18 @@ Each level can be specified from a code:
 
 If you omit `level` argument `0` will be used the same way as with `[SerializableMember]`.
 
-#### Nested levels for root type
+### Root types
 
-You may want to serialize collection as a root object like
+When you pass an instance as a root object
+
+    model.Serialize(ms, new Bar());
+
+it will use settings specified for type.
+
+
+#### Collections for root type
+
+You may want to serialize a collection as a root object like
 
     model.Serialize(ms, new List<Bar>[0]);
 
@@ -92,4 +101,5 @@ for nested level 2 settings specified on the `Bar` type will be used. If you wan
     model.Add(typeof(List<Bar>[]), true)
             .SetNestedSettingsWhenRoot(x => x.V.Format = ValueFormat.Compact, 2);
 
-Note that <i>not</i> nested collections may use <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collection-formats#auxiliary-mode">Auxiliary mode</a>.
+
+Note that <i>not</i> nested collections may use <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections#auxiliary-mode">Auxiliary mode</a>.
