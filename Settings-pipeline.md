@@ -16,27 +16,41 @@ Or from code:
 
     RuntimeTypeModel model = TypeModel.Create();
     var tm = model.Add(typeof(Foo), true); // may already exist, it's ok
-    tm.DefaultValueFormat = ValueFormat.Reference;
+    tm.DefaultFormat = ValueFormat.Reference;
+
+#### Type override
+
+Overrides a type settings on model-level:
+
+    RuntimeTypeModel model = TypeModel.Create();
+    // all types will have Compact format
+    model.AddTypeOverride(type => type.DefaultFormat = ValueFormat.Compact);
+
+Overrides are called before finalizing type settings which happens when a type is first used for building a member serializer or root serializer is being built.
 
 #### Member itself
 
 Can be specified with attribute:
 
-    [SerializableMember(1, ValueFormat.Compact)]
+    [SerializableMember(5, ValueFormat.Compact)]
     public Foo FooMember { get; set; }
 
 Or from code:
 
     RuntimeTypeModel model = TypeModel.Create();
     var tm = model.Add(typeof(Foo), true); // may already exist, it's ok
-    tm[1].SetSettings(x => x.V.ValueFormat = ValueFormat);
+    tm[5].SetSettings(x => x.V.ValueFormat = ValueFormat);
 
-### Override
 
-Can be specified only from code:
+#### Member override
+
+Overrides a member settings on model-level:
 
     RuntimeTypeModel model = TypeModel.Create();
-    model.Override(
+    // all types will have Compact format
+    model.AddFieldOverride(type => type.SetSettings(x => x.V.Format = ValueFormat.Compact);
+
+Overrides are called before finalizing member settings which happens when a container type serializer is being built.
 
 #### Member nested levels
 
