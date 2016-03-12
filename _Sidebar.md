@@ -10,6 +10,8 @@
 
 [**Collections**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections)
 
+[**Settings pipeline**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Settings-pipeline)
+
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
 [**Batch types registration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Batch-types-registration)
