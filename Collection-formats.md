@@ -15,21 +15,6 @@ The default format is `Enhanced` but in compatibility mode it's replaced with `P
 * Always packed for better output size, also applied to non-primitive types.
 * Supported referencing an array from inside itself.
 
-### Collection handling
-
-Collection types use a special handling and can't have serializable members. You may want your type to be handled not as a collection:
-
-    [SerializableType(IgnoreListHandling = true)]
-    class NotACollection : IList<int>
-    {
-        // ...
-    }
-
-Or the same using code mapping:
-
-    RuntimeTypeModel model = TypeModel.Create();
-    model.Add(typeof(NotACollection), true).IgnoreListHandling = true;
-
 ### Format specifying
 
 ##### You can specify desired format on a type using an attribute. In this example `Persons` will be serialized using Protobuf collection format:
@@ -99,14 +84,6 @@ Or using code mapping:
     model.Add(typeof(Foo), true)[5]
         .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
              /* nested level: */ 1);
-
-### Auxiliary mode
-
-For <i>not</i> nested collections without a contract attribute (SerializableType, DataContract, etc) the Auxiliary mode is used unless a collection type is explicitly registered with `model.Add`. You can disable this behavior by specifying `model.AlwaysUseTypeRegistrationForCollections = true`.
-
-The purpose of this mode is to allow serialization for unknown collection types when an item type is registered. It may be useful for precompiled models where adding a new collection type is not possible.
-
-Auxiliary mode always uses `GoogleNotPacked` format.
 
 ### Legacy members
 For members mapped with protobuf-net attributes:
