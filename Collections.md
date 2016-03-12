@@ -1,6 +1,6 @@
-### Formats
+### Available formats
 
-See 
+See https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collection-formats
 
 ### Collection handling
 
