@@ -16,6 +16,8 @@ Or from a code:
     var tm = model.Add(typeof(Foo), true); // may already exist, it's ok
     tm.DefaultFormat = ValueFormat.Reference;
 
+For generics concrete types (not definitions) should be registered.
+
 #### 2. Type override
 
 Provides an override which will be applied on all model types:
