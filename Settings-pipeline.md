@@ -1,6 +1,6 @@
 ### Member Settings
 
-Each member settings are determined from multiple layers, each layer overrides values specified in previous layers. Some layers can only be specified from code by using `RuntimeTypeModel`. In examples I will use the `ValueFormat` setting which is described in details <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats">here</a>.
+Each member settings are determined from multiple layers and each of them overrides values specified in previous layers. Some layers can only be specified from code by using `RuntimeTypeModel`. In examples I will use the `Format` setting which is described in details <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats">here</a>.
 
 #### Declared type
 
@@ -20,13 +20,13 @@ Or from a code:
 
 #### Type override
 
-Overrides a type settings on model-level:
+Provides an override which will be applied on all model types:
 
     RuntimeTypeModel model = TypeModel.Create();
     // all types will have Compact format
     model.AddTypeOverride(type => type.DefaultFormat = ValueFormat.Compact);
 
-Overrides are called before finalizing type settings which happens when a type is first used for building a member serializer or root serializer is being built.
+Overrides are invoked before finalizing type settings which happens when a type is first used for building a member serializer or root serializer is being built.
 
 #### Member itself
 
@@ -44,13 +44,13 @@ Or from a code:
 
 #### Member override
 
-Overrides a member settings on model-level:
+Provides an override which will be applied on all model type members:
 
     RuntimeTypeModel model = TypeModel.Create();
     // all types will have Compact format
     model.AddFieldOverride(type => type.SetSettings(x => x.V.Format = ValueFormat.Compact);
 
-Overrides are called before finalizing member settings which happens when a container type serializer is being built.
+Overrides are invoked before finalizing member settings which happens when a container type serializer is being built.
 
 ### Member nested levels
 
@@ -75,9 +75,13 @@ E.g. level 2 will use settings of type `Bar` overridden by specified settings on
     [SerializableMemberNested(2, ValueFormat.Compact)] // serialize Bar as compact
     public List<Bar>[] Bars { get; set; }
 
+Settings specified on `[SerializableMember]` will apply to nested level 0.
+
 Each level can be specified from a code:
 
     tm[5].SetSettings(x => x.V.Format = ValueFormat, /* nested level: */ 2);
+
+If you omit `level` argument the level 0 settings will be set.
 
 ##### Nested levels for root type
 
@@ -85,6 +89,7 @@ If you want to serialize collection as a root object like
 
     model.Serialize(ms, new List<Bar>());
 
-the settings specified for `Bar` type will be used for nested level 1. If you want to override them only for `List<Bar>` case you can do it from code like:
+for nested level 1 settings specified for `Bar` type will be used. If you want to override them for `List<Bar>` case you can do it from code like:
 
-    model.Add(typeof(List<Bar>), true).SetNestedSettingsWhenRoot(x => x.V.Format = ValueFormat.Compact, 1);
+    model.Add(typeof(List<Bar>), true)
+            .SetNestedSettingsWhenRoot(x => x.V.Format = ValueFormat.Compact, 1);
