@@ -102,4 +102,4 @@ for nested level 2 settings specified on the `Bar` type will be used. If you wan
             .SetNestedSettingsWhenRoot(x => x.V.Format = ValueFormat.Compact, 2);
 
 
-Note that <i>not</i> nested collections may use <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections#auxiliary-mode">Auxiliary mode</a>.
+Note that <i>not nested root</i> collections may use <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections#auxiliary-mode">Auxiliary mode</a>.
