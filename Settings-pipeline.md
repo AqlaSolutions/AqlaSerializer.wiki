@@ -24,7 +24,7 @@ Provides an override which will be applied on all model types:
     // all types will have Compact format
     model.AddTypeOverride(type => type.DefaultFormat = ValueFormat.Compact);
 
-Overrides are invoked before finalizing type settings which happens when a type is first used for building a member serializer or root serializer is being built.
+Overrides are invoked before finalizing type settings which happens when a type is first used for building a member serializer or when a root serializer is being built.
 
 #### 3. Member itself
 
