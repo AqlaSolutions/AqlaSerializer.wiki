@@ -8,7 +8,7 @@
 
 [**Member formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats)
 
-[**Collection formats**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collection-formats)
+[**Collections**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections)
 
 [**Changing auto-add behavior**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Changing-auto-add-behavior)
 
