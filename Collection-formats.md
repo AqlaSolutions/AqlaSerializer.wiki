@@ -85,6 +85,13 @@ Or using code mapping:
         .SetSettings(x => x.V.Collection.Format = CollectionFormat.Enhanced,
              /* nested level: */ 1);
 
+### Auxiliary mode
+
+For <i>not</i> nested collections without a contract attribute (SerializableType, DataContract, etc) the Auxiliary mode is used unless a type is explicitly registered with `model.Add`. You can disable this behavior by specifying `model.AlwaysUseTypeRegistrationForCollections = true`.
+
+The purpose of this mode is to allow serialization for any collection types when an item type is registered. It may be useful for precompiled models where adding a new collection type is not possible.
+
+Auxiliary mode always uses `GoogleNotPacked` format.
 
 ### Legacy members
 For members mapped with protobuf-net attributes:
