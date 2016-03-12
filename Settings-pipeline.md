@@ -79,7 +79,7 @@ Each level can be specified from a code:
 
     tm[5].SetSettings(x => x.V.Format = ValueFormat, /* nested level: */ 2);
 
-If you omit `level` argument `0` will be used the same way as with `[SerializableMember]`.
+If you omit `level` argument then level 0 will be used the same way as with `[SerializableMember]`.
 
 ### Root types
 
