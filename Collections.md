@@ -23,7 +23,7 @@ All of them are incompatible between each other (except that changing from `Prot
 
 The default format is `Enhanced` but in compatibility mode it's replaced with `Protobuf`.
 
-### Enhanced format features
+#### Enhanced format features
 * Nested collections support.
 * Multidimensional arrays support (in addition to single-dimensional).
 * Empty arrays are not treated the same as null and vice versa.
@@ -37,7 +37,7 @@ For <i>not nested root</i> collections without a contract attribute (Serializabl
 
 The purpose of this mode is to allow serialization of unknown collection types when an item type is registered. It may be useful for precompiled models where adding a new collection type is not possible.
 
-Auxiliary mode always uses `GoogleNotPacked` format.
+Auxiliary serialization always uses `GoogleNotPacked` format.
 
 ### Format specifying
 
