@@ -1,5 +1,3 @@
-### Member Settings
-
 Each member settings are determined from multiple layers and each of them overrides values specified in previous layers. Some layers can only be specified from code by using `RuntimeTypeModel`. In examples I will use the `Format` setting which is described in details <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Member-Formats">here</a>.
 
 #### 1. Declared type
@@ -52,7 +50,7 @@ Provides an override which will be applied on all model type members:
 
 Overrides are invoked before finalizing member settings which happens when a container type serializer is being built.
 
-### Member nested levels
+### Nested levels
 
 Collection members have nested levels e.g.
 
