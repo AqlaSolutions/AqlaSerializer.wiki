@@ -65,7 +65,7 @@ Be aware that you can't directly serialize objects with protobuf-net and than de
 See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility">Protocol Buffers support page</a>.
 
 ## Platforms
-Everything is the same as in protobuf-net but support for CF 2, CF 3.5, Windows Phone 7 and .NET 1.1 has been dropped.
+Everything is the same as in protobuf-net but support for CF 2, CF 3.5, Windows Phone 7, Silverlight 4 and .NET 1.1 has been dropped.
 
 ## Other
 vdproj installation project has been removed.
