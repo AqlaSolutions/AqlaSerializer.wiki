@@ -2,7 +2,7 @@
 
 MS .NET 2.0+, Mono 2 and higher, Unity3D 4+, Windows Phone 8, WinRT, iOS,
 
-Portable (Silverlight 4+, .NET for Windows Store apps, .NET 4+, WP7+, Xamarin.Android, Xamarin.iOS, XBox 360),
+Portable (Silverlight 5, .NET for Windows Store apps, .NET 4+, WP8+, Xamarin.Android, Xamarin.iOS, XBox 360),
 
 WCF integration.
 
