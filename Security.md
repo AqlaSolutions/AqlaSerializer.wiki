@@ -9,6 +9,6 @@ AqlaSerializer is made to be able to stand against possible security exploits an
 
 `RuntimeTypeModel.AutoAddMissingTypes` when set to `false` disables registering of unknown types during deserialization (i.e. enables type whitelisting). This setting is not applicable to precompiled dlls because they are "frozen" and don't support registering new types.
 
-Whitelisting is also not applicable to <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections#auxiliary-mode">Auxiliary mode</a> and primitives. But Auxiliary mode can be applied only on a root type which is explicitly specified by your code when deserializing so it shouldn't be an issue. 
-
 Dynamic non-primitive types are also subject for whitelisting.
+
+Whitelisting is not applicable to <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections#auxiliary-mode">Auxiliary mode</a> and primitives. But Auxiliary mode can be applied only on a root type which is explicitly specified by your code when deserializing so it shouldn't be an issue. Auxiliary mode works with precompiled dlls too.
