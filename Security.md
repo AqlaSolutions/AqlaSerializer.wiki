@@ -2,7 +2,7 @@ A lot of people think that using serializers to read untrusted data is unsafe.
 
 AqlaSerializer is made to be able to stand against possible security exploits and is suitable to be used for reading untrusted data.
 
-* `TypeModel.RecursionDepthLimit` limits recursion so that your application won't crash with `StackOverflowException`. A specified number is conventional i.e. it shouldn't be treated as a concrete stack frames count. Default is 500.
+* `TypeModel.RecursionDepthLimit` limits recursion so that your application won't crash with `StackOverflowException`. A specified number is conventional i.e. it shouldn't be directly treated as stack frames count. Default is 500.
 * `MetaType.ArrayLengthReadLimit` per type limits maximum array elements count. This setting is not applicable for other collection types because they are not pre-allocated preliminary so their size is limited by an input stream size. Default is 100000.
 
 ## Type whitelisting
