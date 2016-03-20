@@ -9,7 +9,7 @@ It means that deserializing an untrusted input stream may cause an exception (us
 
 ## Type whitelisting
 
-When dealing with untrusted input stream it's strongly recommended to use type whitelisting mode to forbid malicious code evaluation.
+When dealing with untrusted input stream it's strongly recommended to use type whitelisting mode to forbid any malicious code evaluation.
 
 `RuntimeTypeModel.AutoAddMissingTypes` when set to `false` disables registering of unknown types during deserialization (i.e. enables type whitelisting). This setting is not applicable to precompiled dlls because they are "frozen" and don't support registering new types.
 
