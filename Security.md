@@ -1,0 +1,14 @@
+A lot of people think that using serializers to read untrusted data is unsafe. 
+
+AqlaSerializer is made to be able to stand against possible security exploits and is suitable to be used for reading untrusted data.
+
+* `TypeModel.RecursionDepthLimit` limits recursion so that your application won't crash with `StackOverflowException`. Default is 500.
+* `MetaType.ArrayLengthReadLimit` per type limits maximum array elements count. This setting is not applicable for other collection types because they are not pre-allocated preliminary so their size is limited by an input stream size. Default is 100000.
+
+## Type whitelisting
+
+`RuntimeTypeModel.AutoAddMissingTypes` when set to `false` disables registering of unknown types during deserialization (i.e. enables type whitelisting). This setting is not applicable to precompiled dlls because they are "frozen" and don't support registering new types.
+
+Whitelisting is ignored for <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Collections#auxiliary-mode">Auxiliary mode</a> and primitives. But auxiliary mode can be applied only on a root type which is explicitly specified by your code when deserializing so it shouldn't be an issue. 
+
+Non-primitive types read for field mapped with `DynamicType` are also subject for whitelisting.
