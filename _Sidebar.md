@@ -18,6 +18,8 @@
 
 [**Protocol Buffers compatibility**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Protocol-Buffers-compatibility)
 
+[**Security**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Security)
+
 [**Platforms**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Platforms)
 
 [**Contribution / Planned features**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Contribution-and-planned-features)
