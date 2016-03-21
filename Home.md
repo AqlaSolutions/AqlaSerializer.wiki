@@ -24,4 +24,5 @@ The usage is very simple; at the most basic level, simply read from a stream or 
 	
 	var person = Serializer.Deserialize<Person>(inputStream);
 
+<div align=center><b><a href="https://github.com/AqlaSolutions/AqlaSerializer/releases">Download the latest release</a></b></div>
 <div align=center><b>See also <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started">Getting Started</a></b></div>
