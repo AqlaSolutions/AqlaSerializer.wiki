@@ -5,7 +5,7 @@ AqlaSerializer is made to be able to stand against possible security exploits an
 * `TypeModel.RecursionDepthLimit` limits recursion so that your application won't crash with `StackOverflowException`. A specified number is conventional i.e. it shouldn't be directly treated as stack frames count. Default is 500.
 * `MetaType.ArrayLengthReadLimit` per type limits maximum array elements count. This setting is not applicable for other collection types because they are not pre-allocated preliminary so their size is limited by an input stream size. Default is 100000.
 
-It means that deserializing an untrusted input stream may only throw an exception (usually `ProtoException`, `NullReferenceException` or `InvalidOperationException`) which you should simply handle with a `try-catch` block but it won't crash your entire application.
+It means that deserializing an untrusted input stream may throw an exception (usually `ProtoException`, `NullReferenceException` or `InvalidOperationException`) which you should simply handle with a `try-catch` block but it won't crash your entire application.
 
 ## Type whitelisting
 
