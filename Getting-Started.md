@@ -9,7 +9,7 @@ The simplest way to get started is simply to write your data; for an example you
     class Person 
     {
         public int Id { get; set; }
-        public string Name { get; set: }
+        public string Name { get; set; }
         public Address Address { get; set; }
     }
 
@@ -25,7 +25,7 @@ It is necessary to show that we intend this type to be serialized (i.e. that it 
     class Person
     {
         public int Id { get; set; }
-        public string Name { get; set: }
+        public string Name { get; set; }
         public Address Address { get; set; }
     }
 
