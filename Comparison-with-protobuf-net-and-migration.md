@@ -7,6 +7,7 @@ For Aqla and third party attributes reference tracking and null support are enab
 
 ## Collections
 * Nested collections are supported.
+* Multidimensional arrays are supported.
 * Empty array is not the same as null and vice versa.
 * Always packed for better output size.
 * Possible versioning between arrays and lists.
