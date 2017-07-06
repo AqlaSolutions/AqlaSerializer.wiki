@@ -8,4 +8,4 @@ Remember that the import/export functionality does not synchronize member field 
 
 As an alternative you can just add types in the same order for both `RuntimeTypeModels` or specify derived types field numbers with `SerializeDerivedType` attribute. `RuntimeTypeModel.Add(Assembly)` automatically sorts types by `FullName` so they are added in the same order each time.
 
-Precompilation bakes subtype numbers into dll so import/export is only needed for `RuntimeTypeModel`.
+Precompilation bakes subtype numbers into dll so import/export is only possible on `RuntimeTypeModel`.
