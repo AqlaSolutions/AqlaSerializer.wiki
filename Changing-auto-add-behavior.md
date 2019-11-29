@@ -1,4 +1,4 @@
-When AqlaSerializer meets unknown type it tries to recognize it automatically the same way as `RuntimeTypeMode.Add(type, true)` does. 
+When AqlaSerializer meets unknown type it tries to recognize it automatically the same way as `RuntimeTypeModel.Add(type, true)` does. 
 
 You can get or set the current `IAutoAddStrategy` with `RuntimeTypeModel.AutoAddStrategy`. The default strategy can be casted to `AutoAddStrategy` so you can alter its settings. To avoid unpredictable side effects please don't try hot-swapping `AutoAddStrategy` or changing its settings between adding related (via inheritance or composition) types.
 
