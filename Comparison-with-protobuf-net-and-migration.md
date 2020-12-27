@@ -6,13 +6,14 @@ Are you tired of endless ProtoExceptions like `Internal error; a key mismatch oc
 For Aqla and third party attributes reference tracking and null support are enabled by default where appropriate.
 
 ## Collections
-* Nested collections are supported.
-* Multidimensional arrays are supported.
-* Empty array is not the same as null and vice versa.
-* Always packed for better output size.
-* Possible versioning between arrays and lists.
-* For collections subtype information is written.
-* Settings can be specified separately per collection member and nested value.
+*    Nested collections
+*    Multidimensional arrays
+*    Empty array is not the same as null and vice versa
+*    More compact
+*    Versioning between arrays and lists
+*    Better handling of collection subtypes
+*    You can control serialization separately for collection member and for its elements (and even for their inner elements if they are collections too)
+
 
 ## Attributes
 * You may reference both protobuf-net dll and AqlaSerializer because attributes have different names.
@@ -56,6 +57,13 @@ AqlaSerializer new attributes have improved behavior which you need to take into
 The legacy attributes are not affected by this.
 
 And there are more `ImplicitFields` options are available now.
+
+### Internals
+* Serializers generate more correct and faster IL with Compile() or CompileInPlace()
+* Using RunSharp instead of pure IL generation to make serializers compilation code easier to maintain 
+* Performance improvements
+* Significant refactorings for better maintainability and extensibility
+* More control of serialization and type-registration behavior
 
 ## Tests
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
