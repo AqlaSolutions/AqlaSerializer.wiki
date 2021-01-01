@@ -1,5 +1,6 @@
 # Getting Started
 
+You can read some basics about AqlaSerializer in <a href="https://github.com/AqlaSolutions/AqlaSerializer/blob/master/README.md">README</a>.
 
 Install from <a href="https://www.nuget.org/packages/aqlaserializer/">nuget</a> or <a href="https://github.com/AqlaSolutions/AqlaSerializer/releases">manually</a>.
 
