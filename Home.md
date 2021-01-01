@@ -26,7 +26,7 @@ The usage is very simple; at the most basic level, simply read from a stream or 
 ## Getting Started
 
 
-Download from <a href="https://www.nuget.org/packages/aqlaserializer/">nuget</a> or <a href="https://github.com/AqlaSolutions/AqlaSerializer/releases">manually</a>.
+Install from <a href="https://www.nuget.org/packages/aqlaserializer/">nuget</a> or <a href="https://github.com/AqlaSolutions/AqlaSerializer/releases">manually</a>.
 
 To be able to use AqlaSerializer features you need to import its main namespace:
 
