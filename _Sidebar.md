@@ -1,7 +1,5 @@
 [**About AqlaSerializer**](https://github.com/AqlaSolutions/AqlaSerializer/wiki)
 
-[**Getting started**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Getting-Started)
-
 [**Comparison with protobuf-net and migration**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Comparison-with-protobuf-net-and-migration)
 
 [**Versioning, field numbers and hierarchy**](https://github.com/AqlaSolutions/AqlaSerializer/wiki/Versioning-and-field-numbers)
