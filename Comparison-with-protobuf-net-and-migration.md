@@ -64,6 +64,7 @@ And there are more `ImplicitFields` options are available now.
 * Performance improvements
 * Significant refactorings for better maintainability and extensibility
 * More control of serialization and type-registration behavior
+* For long data when output stream supports seeking doesn't keep things in internal buffer
 
 ## Tests
 As AqlaSerializer is basically a fork of protobuf-net, it's checked against the same tests. The behavior should be nearly the same for legacy attributes as it passes practically all protobuf-net tests which are not related to its write format.
