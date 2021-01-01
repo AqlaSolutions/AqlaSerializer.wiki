@@ -1,3 +1,5 @@
+## This page was merged into <a href="https://github.com/AqlaSolutions/AqlaSerializer/wiki">the main page</a>
+
 To be able to use AqlaSerializer features you need to import its main namespace:
 
     using AqlaSerializer;
