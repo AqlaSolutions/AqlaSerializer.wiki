@@ -1,10 +1,10 @@
 There are two possible formats:
 
-* Compact - plain Google Protocol Buffers format without null support and reference tracking.
-* Enhanced - not compatible with `Compact`, reading is compatible between different enhanced write modes:
- * MinimalEnhancement - has null support but still can be applied to non-nullable types.
- * Reference - adds reference tracking, includes MinimalEnhancement.
- * LateReference - indicates that the value should not be traversed recursively, includes Reference.
+1. Compact - plain Google Protocol Buffers format without null support and reference tracking.
+2. Enhanced - not compatible with `Compact`, reading is compatible between different enhanced write modes:
+ *   MinimalEnhancement - has null support but still can be applied to non-nullable types.
+ *   Reference - adds reference tracking, includes MinimalEnhancement.
+ *   LateReference - indicates that the value should not be traversed recursively, includes Reference.
 
 #### Format specifying
 
